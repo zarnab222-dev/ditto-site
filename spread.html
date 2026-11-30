@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matchup Spread — Ditto</title>
+<meta name="description" content="Export Ditto's live Pokémon TCG Live Ranked matchup spread as a shareable PNG card: record, win rate and Elo by opponent archetype, from clean Arceus League games.">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ditto.zarnab.dev/spread">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ditto">
+<meta property="og:url" content="https://ditto.zarnab.dev/spread">
+<meta property="og:title" content="Ditto — Matchup spread">
+<meta property="og:description" content="Live matchup spread for an RL agent on Pokémon TCG Live Ranked. One click to PNG.">
+<meta property="og:image" content="https://ditto.zarnab.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://gist.githubusercontent.com" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<style>
+  .wrap.studio { max-width: 1120px; padding-top: 28px; }
+  .crumbs { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font-size: 13px; color: var(--ink-2); }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .studio-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--ink); padding: 18px 0 14px; }
+  .studio-head h1 { font-size: 30px; }
+  .studio-head p { margin: 0; color: var(--ink-2); font-size: 13px; text-align: right; max-width: 46ch; }
+
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .ctl { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); }
+  .ctl > span { white-space: nowrap; }
+  .bar select {
+    font: 500 13px var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--rule);
+    border-radius: 6px; padding: 6px 28px 6px 10px; min-width: 0; max-width: 260px;
+    appearance: none; -webkit-appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, var(--ink-2) 50%), linear-gradient(135deg, var(--ink-2) 50%, transparent 50%);
+    background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%; background-size: 5px 5px; background-repeat: no-repeat;
+  }
+  .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+  .seg button { font: 500 12.5px var(--sans); color: var(--ink-2); background: transparent; border: 0; padding: 6px 11px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--rule); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .switch { display: inline-flex; align-items: center; gap: 8px; font: 500 12.5px var(--sans); color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; }
+  .switch i { width: 30px; height: 18px; border-radius: 9px; background: var(--rule); position: relative; transition: background .15s; flex: none; }
+  .switch i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); transition: transform .15s; }
+  .switch[aria-checked="true"] i { background: var(--ink); }
+  .switch[aria-checked="true"] i::after { transform: translateX(12px); }
+  .acts { margin-left: auto; display: inline-flex; gap: 8px; }
+  .btn { font: 600 13px var(--sans); border-radius: 6px; padding: 7px 14px; cursor: pointer; border: 1px solid var(--ink); background: transparent; color: var(--ink); min-width: 108px; }
+  .btn.primary { background: var(--ink); color: var(--bg); }
+  .btn:hover { opacity: .88; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .stage { padding: 28px 0 8px; }
+  #card { display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 12px 40px -12px rgba(0,0,0,.28); background: var(--band); }
+  .status-line { text-align: center; font: 400 12px var(--mono); color: var(--ink-3); padding: 6px 0 0; overflow-wrap: anywhere; }
+  .note { max-width: 800px; margin: 22px auto 0; font-size: 13px; color: var(--ink-2); }
+  .note b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 720px) {
+    .wrap.studio { padding: 20px 16px 48px; }
+    .studio-head { flex-direction: column; gap: 6px; }
+    .studio-head p { text-align: left; }
+    .acts { margin-left: 0; width: 100%; }
+    .acts .btn { flex: 1; }
+    .bar select { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap studio">
+  <nav class="crumbs" aria-label="Site">
+    <a href="/">← Overview</a>
+    <a href="https://ditto-tracker.vercel.app" rel="noopener">Live tracker ↗</a>
+  </nav>
+  <header class="studio-head">
+    <h1>Matchup spread</h1>
+    <p>Clean, completed Ranked games in the Arceus League, by opponent archetype. The preview is the exported image.</p>
+  </header>
+
+  <div class="bar" role="toolbar" aria-label="Card options">
+    <label class="ctl"><span>Model</span><select id="model" aria-label="Model"><option>Loading…</option></select></label>
+    <div class="ctl"><span>Theme</span>
+      <div class="seg" role="group" aria-label="Theme">
+        <button type="button" data-seg="theme" data-val="dark">Dark</button>
+        <button type="button" data-seg="theme" data-val="light">Light</button>
+      </div>
+    </div>
+    <div class="ctl"><span>Aspect</span>
+      <div class="seg" role="group" aria-label="Aspect">
+        <button type="button" data-seg="aspect" data-val="auto">Auto</button>
+        <button type="button" data-seg="aspect" data-val="16x9">16:9</button>
+      </div>
+    </div>
+    <button type="button" class="switch" id="group" role="switch" aria-checked="true"><i></i>Group 1-game decks</button>
+    <div class="acts">
+      <button type="button" class="btn" id="copy">Copy PNG</button>
+      <button type="button" class="btn primary" id="dl">Download PNG</button>
+    </div>
+  </div>
+
+  <div class="stage"><canvas id="card" width="1600" height="900" role="img" aria-label="Matchup spread card"></canvas></div>
+  <p class="status-line" id="status" aria-live="polite">Loading live feed…</p>
+
+  <p class="note"><b>How to read it.</b> Each tile is one opponent archetype: record, win rate, and a bar filled to the win rate. Favored (&gt;55%) ▲, even (45–55%) ◆, unfavored (&lt;45%) ▼ — shape and lightness carry the meaning, not hue alone. Only clean, completed Ranked games after the Arceus League unlock count. Small samples: read single-digit records as anecdotes.</p>
+</div>
+<div id="export-out" hidden></div>
+<script src="/assets/snapshot.js"></script>
+<script src="/assets/spread.js"></script>
+</body>
+</html>

@@ -35,6 +35,7 @@ def sanitize_live(l):
         "state": l.get("state"),
         "mode": l.get("mode"),
         "deck": l.get("deck"),
+        "deck_sprites": [x for x in (l.get("deck_sprites") or []) if isinstance(x, str)],
         "active_model": pick(l.get("active_model") or {}, ["model_label", "checkpoint_update", "checkpoint_sha256"]),
         "opponent_archetype": l.get("opponent_archetype"),
         "win_prob": l.get("win_prob"),
@@ -50,7 +51,16 @@ def sanitize_live(l):
             "per_model": cal.get("per_model") or {},
             "history": [pick(h, ["n", "at", "model", "winner", "opp", "opp_elo", "elo", "elo_after", "delta", "status"]) for h in e.get("history") or []],
         },
+        # Completed games only, display fields only (powers /spread offline).
+        "games": [sanitize_game(g) for g in l.get("games") or [] if g.get("winner") in ("you", "opponent")],
     }
+
+
+def sanitize_game(g):
+    out = pick(g, ["model_label", "opponent_archetype", "winner", "went", "mode", "deck", "elo"])
+    out["opponent_sprites"] = [s for s in (g.get("opponent_sprites") or []) if isinstance(s, str)][:2]
+    out["bridge_quality"] = {"status": (g.get("bridge_quality") or {}).get("status")}
+    return out
 
 
 def sanitize_metrics(m):
