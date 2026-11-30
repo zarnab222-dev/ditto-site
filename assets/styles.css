@@ -3,7 +3,7 @@
   --bg: #f7f6f2;
   --ink: #141413;
   --ink-2: #55534e;
-  --ink-3: #8a877f;
+  --ink-3: #63615b;
   --rule: #d9d6cd;
   --rule-2: #e9e6de;
   --band: #efede6;
@@ -22,7 +22,7 @@
     --bg: #111110;
     --ink: #edebe4;
     --ink-2: #a9a69d;
-    --ink-3: #75726a;
+    --ink-3: #8c8980;
     --rule: #33322e;
     --rule-2: #24231f;
     --band: #1b1a18;
@@ -36,7 +36,7 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #111110; --ink: #edebe4; --ink-2: #a9a69d; --ink-3: #75726a;
+  --bg: #111110; --ink: #edebe4; --ink-2: #a9a69d; --ink-3: #8c8980;
   --rule: #33322e; --rule-2: #24231f; --band: #1b1a18; --accent: #f0703a;
   --good: #5cb878; --bad: #ec6a5e; --warn: #d9a441; --tip-bg: #edebe4; --tip-ink: #111110;
 }
@@ -167,8 +167,9 @@ h2 { font-size: 15px; font-weight: 600; margin: 0; letter-spacing: -0.005em; }
 .vd.null { color: var(--warn); } .vd.null::before { content: "○"; }
 .vd.failed { color: var(--bad); } .vd.failed::before { content: "✕"; }
 .vd.running { color: var(--accent); } .vd.running::before { content: "●"; font-size: 10px; }
-.vd.baseline, .vd.merged, .vd.open, .vd.parked { color: var(--ink-2); }
-.vd.baseline::before, .vd.merged::before { content: "■"; font-size: 9px; }
+.vd.baseline, .vd.merged, .vd.open, .vd.parked, .vd.shipped, .vd.active { color: var(--ink-2); }
+.vd.baseline::before, .vd.merged::before, .vd.shipped::before { content: "■"; font-size: 9px; }
+.vd.active::before { content: "◐"; font-size: 11px; }
 .vd.open::before { content: "□"; font-size: 11px; }
 .vd.parked::before { content: "‖"; }
 

@@ -13,7 +13,8 @@
     "Ditto 3-large-s":   { exp: "Exp 07", chg: "46-deck meta pool + repaired search" },
     "Ditto 4-large":     { exp: "Exp 08", chg: "146-deck pool, PPO + ExIt, greedy" },
     "Ditto 5":           { exp: "Exp 11", chg: "Tick–tock league, HammerPult specialist" },
-    "Ditto 5.1":         { exp: "Exp 13", chg: "Tock #2 vs exploiter-v3b league" }
+    "Ditto 5.1":         { exp: "Exp 13", chg: "Tock #2 vs exploiter-v3b league" },
+    "Ditto 5.2":         { exp: "Exp 14", chg: "90u Tick #3 → Tock #3 league" }
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -78,11 +79,18 @@
     $("k-elo-s").textContent = L.active_model && L.active_model.model_label ? L.active_model.model_label + " live" : "";
     $("k-peak").textContent = fmt(e.peak);
     $("k-peak-s").textContent = e.peak_model || "";
-    $("k-gap").textContent = e.current ? sign(TARGET - e.current) : "—";
+    $("k-gap").textContent = e.current ? fmt(Math.max(0, TARGET - e.current)) : "—";
     var w = 0, l = 0;
     e.by_model.forEach(function (r) { w += r.wins || 0; l += r.losses || 0; });
     $("k-games").textContent = fmt(e.arceus_games || w + l);
     $("k-games-s").textContent = w + l ? w + "–" + l + " W–L" : "";
+  }
+
+  function renderExpKpi() {
+    var X = (window.DITTO_LEDGER || []).filter(function (r) { return r.cat !== "eng"; });
+    var c = function (v) { return X.filter(function (r) { return r.v === v; }).length; };
+    $("k-exp").textContent = X.length;
+    $("k-exp-s").textContent = c("promoted") + " promoted · " + c("running") + " running";
   }
 
   /* ---------- status strip ---------- */
@@ -270,7 +278,7 @@
   }
 
   /* ---------- Fig 3: ledger ---------- */
-  var VLABEL = { promoted: "Promoted", null: "Null", failed: "Failed gate", running: "Running", baseline: "Baseline", merged: "Merged", open: "Open", parked: "Parked" };
+  var VLABEL = { promoted: "Promoted", null: "Null", failed: "Failed gate", running: "Running", baseline: "Baseline", merged: "Merged", open: "Open", parked: "Parked", shipped: "Shipped", active: "Active" };
   var filter = "all", newest = true;
   function renderLedger() {
     var rows = (window.DITTO_LEDGER || []).slice();
@@ -283,6 +291,7 @@
       return r.v === filter;
     });
     var M = data.metrics, prog = "";
+    var runExp = parseInt((String((M && M.run_name) || "").match(/Exp\s*#?\s*(\d+)\b/i) || [])[1], 10);
     if (M && M.ppo && M.ppo.update != null) {
       var tgt = (String((M.status || {}).preset || "").match(/(\d+)u\b/) || [])[1];
       var tm = trainingModel(M);
@@ -290,7 +299,7 @@
     }
     document.querySelector("#ledger-t tbody").innerHTML = rows.map(function (r) {
       return '<tr><td class="id">' + esc(r.id) + '</td><td class="dt">' + esc(r.d.slice(5).replace("-", "/")) + '</td><td class="mt">' + esc(r.m) +
-        '</td><td class="res">' + esc(r.r) + (r.live && prog ? '<span class="liveprog">' + esc(prog) + "</span>" : "") +
+        '</td><td class="res">' + esc(r.r) + (r.live && prog && runExp === parseInt(r.id.replace(/\D/g, ""), 10) ? '<span class="liveprog">' + esc(prog) + "</span>" : "") +
         '</td><td class="vdc"><span class="vd ' + esc(r.v) + '">' + esc(VLABEL[r.v] || r.v) + '</span></td><td class="tk">' + esc(r.t) + "</td></tr>";
     }).join("") || '<tr><td colspan="6">No entries.</td></tr>';
   }
@@ -318,12 +327,12 @@
   function renderSrc() {
     var L = data.live, M = data.metrics;
     $("src-state").textContent = (data.src === "live" ? "Source: live feed" : "Source: verified snapshot") +
-      (L ? " · live.json " + String(L.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "") +
-      (M ? " · metrics.json " + String(M.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "");
+      (L ? " · Ranked " + String(L.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "") +
+      (M ? " · Training " + String(M.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "");
   }
 
   function renderAll() {
-    renderKpis(); renderStatus(); renderChart(); renderGameLog(); renderLadder(); renderLedger(); renderSpec(); renderSrc();
+    renderKpis(); renderExpKpi(); renderStatus(); renderChart(); renderGameLog(); renderLadder(); renderLedger(); renderSpec(); renderSrc();
   }
 
   /* ---------- hydration ---------- */

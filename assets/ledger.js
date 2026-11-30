@@ -1,5 +1,5 @@
 /* Experimental ledger. Every figure is transcribed from the private lab notebook (GitHub Issues).
-   v: promoted | null | failed | running | baseline | merged | open | parked; cat: "eng" marks engineering rows
+   v: promoted | null | failed | running | baseline | merged | shipped | active | open | parked; cat: "eng" marks engineering rows
    "Teacher" = 26.8M full-information policy used for privileged distillation.
    live: true -> the result cell is extended at runtime with live training progress. */
 window.DITTO_LEDGER = [
@@ -60,7 +60,7 @@ window.DITTO_LEDGER = [
     m: "Provenance: checkpoint ancestry + digest-bound eval reuse",
     r: "Evals bound to checkpoint and pool digests, masks, seed, pair count, schema. 7/7 tests",
     t: "A resumed run can no longer pass off a different experiment's eval" },
-  { id: "Eng 2", cat: "eng", d: "2026-11-27", v: "open",
+  { id: "Eng 2", cat: "eng", d: "2026-11-27", v: "shipped",
     m: "First live flight: distilled Ditto v1 on the live client",
     r: "1–0 vs built-in AI, 1–0 Ranked",
     t: "End-to-end live execution under the training observation mask" },
@@ -68,11 +68,11 @@ window.DITTO_LEDGER = [
     m: "Live search: CRN-PIMC, 8 sampled worlds, served as Ditto 2.1-large-s",
     r: "Shadow replay root match 87/87; median 1,082 ms, p95 1,256 ms. Live 7–7; 3-large-s 18–22",
     t: "Search trailed raw greedy live; production search parked" },
-  { id: "Eng 4", cat: "eng", d: "2026-11-28", v: "open",
+  { id: "Eng 4", cat: "eng", d: "2026-11-28", v: "shipped",
     m: "Card coverage for the newest expansion; opponent pool 46 → 146 decks",
     r: "Unknown cards on board in replayed Ranked games: 21.2% → 0.0% (0/383 decisions)",
     t: "Older checkpoints warm-start with zero-extended card embeddings" },
-  { id: "Eng 5", cat: "eng", d: "2026-11-28", v: "open",
+  { id: "Eng 5", cat: "eng", d: "2026-11-28", v: "active",
     m: "Sim-to-live Elo calibration (Bradley–Terry, opponent-adjusted)",
     r: "Anchor Ditto 2.1-large: 1,530 ± 44 live Elo, β = 1.0, σ_transfer = 25",
     t: "Fit β once ≥ 3 checkpoints and ≥ 100 Arceus games are logged" },

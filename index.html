@@ -45,9 +45,9 @@
 <section class="kpis" aria-label="Headline figures">
   <div class="kpi"><span class="k">Current Elo</span><span class="v num" id="k-elo">—</span><span class="s" id="k-elo-s"></span></div>
   <div class="kpi"><span class="k">Peak Elo</span><span class="v num" id="k-peak">—</span><span class="s" id="k-peak-s"></span></div>
-  <div class="kpi"><span class="k">To target</span><span class="v num" id="k-gap">—</span><span class="s">vs 2,000</span></div>
+  <div class="kpi"><span class="k">To target</span><span class="v num" id="k-gap">—</span><span class="s">below 2,000</span></div>
   <div class="kpi"><span class="k">Arceus games</span><span class="v num" id="k-games">—</span><span class="s" id="k-games-s"></span></div>
-  <div class="kpi"><span class="k">Experiments</span><span class="v num">13</span><span class="s">paired 95% CIs</span></div>
+  <div class="kpi"><span class="k">Experiments</span><span class="v num" id="k-exp">13</span><span class="s" id="k-exp-s"></span></div>
 </section>
 
 <section class="status" aria-label="Live status" aria-live="polite">
@@ -126,7 +126,7 @@
 </section>
 
 <footer class="foot">
-  <p>Live figures hydrate from the public telemetry feed (<a href="https://gist.githubusercontent.com/zarnab222-dev/5ed601b0816b7f3a5fa5ff536b476f75/raw/live.json">live.json</a>, <a href="https://gist.githubusercontent.com/zarnab222-dev/5ed601b0816b7f3a5fa5ff536b476f75/raw/metrics.json">metrics.json</a>) every 60 s; a verified snapshot renders if it is unreachable. Experiment IDs refer to a private lab notebook. Started 2026-11-27.</p>
+  <p>Live figures refresh every 60 s from the telemetry feed; a verified snapshot renders offline. Full live telemetry: <a href="https://ditto-tracker.vercel.app" rel="noopener">ditto-tracker.vercel.app</a>. Experiment IDs refer to a private lab notebook. Started 2026-11-27.</p>
   <p id="src-state" class="src"></p>
 </footer>
 
