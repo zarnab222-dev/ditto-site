@@ -187,7 +187,9 @@
       var img = new Image();
       img.crossOrigin = "anonymous";
       img.onload = function () { resolve(trim(img)); };
-      img.onerror = function () { resolve(null); };
+      // Missing form (e.g. a new Mega): fall back to the base species sprite.
+      var base = slug.replace(/-mega(-[xy])?$/, "");
+      img.onerror = function () { base !== slug ? loadSprite(base).then(resolve) : resolve(null); };
       img.src = SPRITE_API + "?slug=" + encodeURIComponent(slug);
     });
     return spriteCache[slug];
