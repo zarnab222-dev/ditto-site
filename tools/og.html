@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+body{margin:0;width:1200px;height:630px;background:#f7f6f2;color:#141413;font-family:Inter,sans-serif;font-feature-settings:"tnum";}
+.w{padding:64px 72px;box-sizing:border-box;height:630px;display:flex;flex-direction:column}
+h1{font-size:96px;letter-spacing:-.04em;margin:0;line-height:1}
+p{font-size:28px;margin:18px 0 0;color:#141413;letter-spacing:-.01em}
+.s{color:#55534e;font-size:22px;margin-top:8px}
+.k{display:flex;border-top:2px solid #141413;margin-top:auto}
+.k div{flex:1;padding:18px 0 0;border-left:1px solid #d9d6cd;padding-left:20px}.k div:first-child{border:0;padding-left:0}
+.k b{display:block;font-size:44px;font-weight:600;letter-spacing:-.02em}.k span{font-size:18px;color:#55534e}
+svg{position:absolute;left:72px;top:290px}
+</style></head><body><div class="w">
+<h1>Ditto</h1><p>RL agent playing Pokémon TCG Live Ranked.</p><p class="s">Training in progress → 2,000 Arceus League Elo</p>
+<div class="k" id="k"></div></div>
+<svg id="sp" width="1056" height="130"></svg>
+<script src="/assets/snapshot.js"></script>
+<script>
+var e=DITTO_SNAPSHOT.live.elo,G=e.history.filter(g=>g.status==='completed'&&g.elo_after!=null);
+var w=0,l=0;e.by_model.forEach(r=>{w+=r.wins;l+=r.losses});
+document.getElementById('k').innerHTML=[[e.peak,'Peak Elo'],[Math.floor(G.length/50)*50+'+','Live Ranked games'],['2,000','Target Elo'],['13','Logged experiments']].map(x=>'<div><b>'+x[0].toLocaleString('en-US')+'</b><span>'+x[1]+'</span></div>').join('');
+var v=G.map(g=>g.elo_after),lo=Math.min(...v)-10,hi=Math.max(...v)+10,W=1056,H=130;
+var d=v.map((y,i)=>(i?'L':'M')+(i/(v.length-1)*W).toFixed(1)+','+((1-(y-lo)/(hi-lo))*H).toFixed(1)).join('');
+var py=((1-(e.peak-lo)/(hi-lo))*H).toFixed(1);
+document.getElementById('sp').innerHTML='<line x1="0" x2="'+W+'" y1="'+py+'" y2="'+py+'" stroke="#c2410c" stroke-dasharray="4 4"/><path d="'+d+'" fill="none" stroke="#141413" stroke-width="2.5" stroke-linejoin="round"/>';
+</script></body></html>
+<!-- render: serve repo root, open /tools/og.html at 1200x630, screenshot to assets/og.png -->

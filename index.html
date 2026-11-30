@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ditto — RL agent on Pokémon TCG Live Ranked</title>
+<meta name="description" content="Autonomous reinforcement-learning agent playing live Pokémon TCG Live Ranked. Training in progress toward 2,000 Arceus League Elo. Live Elo, model generations, and the full experimental ledger.">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ditto.zarnab.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ditto">
+<meta property="og:url" content="https://ditto.zarnab.dev/">
+<meta property="og:title" content="Ditto — RL agent climbing Pokémon TCG Live Ranked">
+<meta property="og:description" content="Privileged DAgger → PPO → PSRO-style league. 200+ live Arceus League games, 13 logged experiments with paired 95% CIs. Training now toward 2,000 Elo.">
+<meta property="og:image" content="https://ditto.zarnab.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ditto — RL agent climbing Pokémon TCG Live Ranked">
+<meta name="twitter:description" content="200+ live Arceus League games, 13 logged experiments with paired 95% CIs. Training now toward 2,000 Elo.">
+<meta name="twitter:image" content="https://ditto.zarnab.dev/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://gist.githubusercontent.com" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div class="mast-row">
+    <h1>Ditto</h1>
+    <nav class="mast-links">
+      <a href="https://ditto-tracker.vercel.app" rel="noopener">Live tracker ↗</a>
+      <a href="https://zarnab.dev" rel="noopener">zarnab.dev ↗</a>
+    </nav>
+  </div>
+  <p class="lede">Reinforcement-learning agent playing Pokémon TCG Live Ranked against humans. Every in-game decision is the model's.</p>
+  <p class="wip">Training in progress. Target: <strong class="num">2,000</strong> Arceus League Elo. All numbers below are live or logged; nothing is projected.</p>
+</header>
+
+<section class="kpis" aria-label="Headline figures">
+  <div class="kpi"><span class="k">Current Elo</span><span class="v num" id="k-elo">—</span><span class="s" id="k-elo-s"></span></div>
+  <div class="kpi"><span class="k">Peak Elo</span><span class="v num" id="k-peak">—</span><span class="s" id="k-peak-s"></span></div>
+  <div class="kpi"><span class="k">To target</span><span class="v num" id="k-gap">—</span><span class="s">vs 2,000</span></div>
+  <div class="kpi"><span class="k">Arceus games</span><span class="v num" id="k-games">—</span><span class="s" id="k-games-s"></span></div>
+  <div class="kpi"><span class="k">Experiments</span><span class="v num">13</span><span class="s">paired 95% CIs</span></div>
+</section>
+
+<section class="status" aria-label="Live status" aria-live="polite">
+  <div class="srow">
+    <span class="sk"><i class="dot" id="d-live"></i>Ranked</span>
+    <span class="sv" id="s-live">—</span>
+    <span class="st" id="s-live-t"></span>
+  </div>
+  <div class="srow">
+    <span class="sk"><i class="dot" id="d-train"></i>Training</span>
+    <span class="sv" id="s-train">—</span>
+    <span class="st" id="s-train-t"></span>
+  </div>
+</section>
+
+<section class="fig" id="elo">
+  <div class="fig-head">
+    <h2><span class="fn">1</span>Arceus League Elo, every Ranked game</h2>
+    <span class="fig-meta" id="elo-meta"></span>
+  </div>
+  <div class="legend" aria-hidden="true">
+    <span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" class="lg-w"/></svg>Win</span>
+    <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" class="lg-l"/></svg>Loss</span>
+    <span><svg width="18" height="10"><line x1="0" y1="5" x2="18" y2="5" class="lg-peak"/></svg>Peak</span>
+    <span class="lg-note">Bands = model generation</span>
+  </div>
+  <div class="chart" id="chart" role="img" aria-label="Line chart of live Arceus League Elo across all Ranked games, segmented by model generation."></div>
+  <details class="tview">
+    <summary>Game log (table)</summary>
+    <div class="tscroll"><table class="tbl" id="gamelog"><thead><tr><th>#</th><th>Model</th><th>Opponent</th><th class="r">Opp Elo</th><th>Result</th><th class="r">Elo</th><th class="r">Δ</th></tr></thead><tbody></tbody></table></div>
+  </details>
+</section>
+
+<section class="fig" id="ladder">
+  <div class="fig-head">
+    <h2><span class="fn">2</span>Model generations, live</h2>
+    <span class="fig-meta">Perf Elo: opponent-adjusted Bradley–Terry, 95% CI</span>
+  </div>
+  <div class="tscroll">
+    <table class="tbl ladder" id="ladder-t">
+      <thead><tr>
+        <th>Model</th><th class="r">Games</th><th class="r">W–L</th><th class="r">WR</th>
+        <th class="r">Perf Elo</th><th class="r">95% CI</th><th class="r">Peak</th><th class="r">Net Δ</th><th>Change</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="fig" id="ledger">
+  <div class="fig-head">
+    <h2><span class="fn">3</span>Experimental ledger</h2>
+    <span class="fig-meta">Paired, seat-swapped evals. Δ in win-rate pp or Elo, 95% CI.</span>
+  </div>
+  <div class="filters" role="toolbar" aria-label="Filter ledger">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="promoted" aria-pressed="false">Promoted</button>
+    <button type="button" data-f="null" aria-pressed="false">Null</button>
+    <button type="button" data-f="failed" aria-pressed="false">Failed gate</button>
+    <button type="button" data-f="running" aria-pressed="false">Running</button>
+    <button type="button" data-f="eng" aria-pressed="false">Engineering</button>
+    <button type="button" class="sort" id="sort" aria-label="Toggle sort order">Newest first</button>
+  </div>
+  <table class="tbl ledger" id="ledger-t">
+    <thead><tr><th>ID</th><th>Date</th><th>Method</th><th>Key result</th><th>Verdict</th><th>Takeaway</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<section class="fig" id="system">
+  <div class="fig-head">
+    <h2><span class="fn">4</span>System</h2>
+    <span class="fig-meta" id="sys-meta"></span>
+  </div>
+  <dl class="spec" id="spec"></dl>
+</section>
+
+<footer class="foot">
+  <p>Live figures hydrate from the public telemetry feed (<a href="https://gist.githubusercontent.com/zarnab222-dev/5ed601b0816b7f3a5fa5ff536b476f75/raw/live.json">live.json</a>, <a href="https://gist.githubusercontent.com/zarnab222-dev/5ed601b0816b7f3a5fa5ff536b476f75/raw/metrics.json">metrics.json</a>) every 60 s; a verified snapshot renders if it is unreachable. Experiment IDs refer to a private lab notebook. Started 2026-11-27.</p>
+  <p id="src-state" class="src"></p>
+</footer>
+
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="/assets/snapshot.js"></script>
+<script src="/assets/ledger.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
