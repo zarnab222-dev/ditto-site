@@ -1,8 +1,39 @@
 /* Experimental ledger. Every figure is transcribed from the private lab notebook (GitHub Issues).
-   v: promoted | null | failed | running | baseline | merged | shipped | active | open | parked; cat: "eng" marks engineering rows
+   v: promoted | null | failed | negative | running | baseline | merged | shipped | active | open | parked; cat: "eng" marks engineering rows
+   ln: "d6" marks the Ditto 6 pure self-play lineage (no Ditto 1–5 weights, pools or evals); all other rows are the archived Ditto 1–5.2 lineage.
    "Teacher" = 26.8M full-information policy used for privileged distillation.
-   live: true -> the result cell is extended at runtime with live training progress. */
+   live: true -> the result cell is extended at runtime with live training progress (Ditto 5 metrics feed);
+   live: "d6" -> extended from the Ditto 6 feed. */
 window.DITTO_LEDGER = [
+  { id: "P0", ln: "d6", d: "2026-12-03", v: "promoted",
+    m: "Batch-size isolation from scratch: P0_8k (200 × 8k) vs P0_32k (50 × 32k) at equal 1.64M decisions",
+    r: "P0_32k vs P0_8k: +110.1 Elo (65.33%). P0_32k u200 vs u50: +97.5 Elo. Brier 0.1660",
+    t: "0 CU" },
+  { id: "P1", ln: "d6", d: "2026-12-03", v: "promoted",
+    m: "Pure self-play scale-up 6.55M → 22.94M decisions; PFSP 0 / 0.25 / 0.50",
+    r: "P1_pfsp25 vs P1_self: +12.2 Elo [−4.8, +29.2]. P1_pfsp50 vs P1_self: +14.9 [−2.0, +32.0]. P1_pfsp50 vs P1_pfsp25: −21.7 [−38.8, −4.8]",
+    t: "PFSP 25/50 validated. 0 CU" },
+  { id: "P2", ln: "d6", d: "2026-12-03", v: "promoted",
+    m: "2×2 factorial: Small 1.3M / Med 3.2M × PFSP 25% / 50%, 22.94M decisions, cosine LR 1e-4 → 3e-5, Colab G4",
+    r: "Incumbent M50_u700, Brier 0.1606",
+    t: "M50_u700 carried forward as the incumbent" },
+  { id: "2B", ln: "d6", d: "2026-12-03", v: "negative",
+    m: "High-LR restart of M50 from u700 (5e-5 → 1.5e-5, 32k / 2ep), Colab G4",
+    r: "u1400: −21.7 Elo [−45.0, +1.4]; on fresh seed 202612042: −25.8 [−50.6, −1.4]",
+    t: "Early-stopped at u1436. 11.07 CU" },
+  { id: "2C", ln: "d6", d: "2026-12-04", v: "promoted",
+    m: "Overnight 4-arm ablation from M50_u700, +9.83M decisions per arm; winner 131k / 1ep / accum=4 / cohort drain",
+    r: "2C_drain_4x_u775 vs M50_u700: +56.1 Elo [+32.7, +80.1], 58.01%. vs 2C_lowLR +43.7, vs 2C_drain +27.9, vs S25_u700 +24.5",
+    t: "Swept all 5 comparators on a fresh seed (256c / 512g, 0 censored); Brier 0.1574. 4.94 CU total, winner 0 CU" },
+  { id: "2D", ln: "d6", d: "2026-12-04", v: "promoted",
+    m: "PFSP-fixed matched new-seed replication on a local RTX 3080 (seed 20261205): 2D_drain_4x vs 2D_drain",
+    r: "2D_drain_4x_u775 vs 2D_drain_u1000: +69.4 Elo [+52.7, +86.6], 59.86% [57.52, 62.21], 613/1,024. vs M50_u700: +47.8 [+27.2, +70.2]. 2D_drain vs M50_u700: −1.4 [−24.5, +21.7]",
+    t: "Fresh eval seed, 512c / 1,024g, 0 censored, 0 aborts. Shared-state Brier 0.1389 vs 0.1626 (A), 0.1518 vs 0.1689 (B). 0 CU" },
+  { id: "2E", ln: "d6", d: "2026-12-04", v: "running", live: "d6",
+    m: "Scale 2D_drain_4x_u775 to 100M decisions: u775 → u1288 (32.8M → 100.0M), 131k / 1ep / accum=4 / cohort drain, PFSP-fixed, Colab G4",
+    r: "In flight",
+    t: "Result pending" },
+
   { id: "Exp 01", d: "2026-11-27", v: "baseline",
     m: "Privileged DAgger distill (2.63M body) → symmetric 16-deck PFSP PPO, 23.79M decisions",
     r: "Distilled student vs live-masked teacher: 72.45% [70.2, 74.8], +168.0 Elo. vs full-info teacher: 48.40% [46.1, 50.8]. PPO vs distill: 50.02% [48.2, 51.9]",

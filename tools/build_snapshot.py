@@ -2,7 +2,7 @@
 
 Only whitelisted, display-safe fields are copied. Usage:
     python tools/build_snapshot.py            # fetch from the public gist
-    python tools/build_snapshot.py live.json metrics.json
+    python tools/build_snapshot.py live.json metrics.json ditto6.json
 """
 import json
 import sys
@@ -76,11 +76,30 @@ def sanitize_metrics(m):
     }
 
 
+def sanitize_ditto6(d):
+    # Ditto 6 continuation-stage status only: no traces, paths or per-update series.
+    s = d.get("stage2b") or {}
+    arms = []
+    for a in s.get("arms") or []:
+        c = a.get("cell") or {}
+        latest = c.get("latest") or {}
+        arms.append({
+            "id": a.get("id"),
+            "status": c.get("status"),
+            "u": latest.get("u", c.get("updates")),
+            "target_u": a.get("target_updates"),
+            "dec": latest.get("dec", c.get("total_decisions")),
+            "dec_s": latest.get("dec_s"),
+        })
+    return {"updated_utc": d.get("updated_utc"), "stage_label": s.get("stage_label"), "issue": s.get("issue"), "arms": arms}
+
+
 def main():
     a = sys.argv[1:]
     live = sanitize_live(load("live.json", a[0] if a else None))
     metrics = sanitize_metrics(load("metrics.json", a[1] if len(a) > 1 else None))
-    body = json.dumps({"live": live, "metrics": metrics}, separators=(",", ":"), ensure_ascii=False)
+    ditto6 = sanitize_ditto6(load("ditto6.json", a[2] if len(a) > 2 else None))
+    body = json.dumps({"live": live, "metrics": metrics, "ditto6": ditto6}, separators=(",", ":"), ensure_ascii=False)
     OUT.write_text("window.DITTO_SNAPSHOT=" + body + ";\n", encoding="utf-8")
     print(f"wrote {OUT} ({OUT.stat().st_size:,} bytes)")
 

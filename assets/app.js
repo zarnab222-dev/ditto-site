@@ -68,8 +68,40 @@
     };
   }
 
-  var snap = window.DITTO_SNAPSHOT || { live: null, metrics: null };
-  var data = { live: snap.live, metrics: snap.metrics, src: "snapshot" };
+  /* Ditto 6: whitelisted display fields only (mirror tools/build_snapshot.py sanitize_ditto6). */
+  function normD6(d) {
+    var s = d.stage2b || {};
+    return {
+      updated_utc: d.updated_utc, stage_label: s.stage_label, issue: s.issue,
+      arms: (s.arms || []).map(function (a) {
+        var c = a.cell || {}, L = c.latest || {};
+        return { id: a.id, status: c.status, u: L.u != null ? L.u : c.updates, target_u: a.target_updates, dec: L.dec != null ? L.dec : c.total_decisions, dec_s: L.dec_s };
+      })
+    };
+  }
+  /* The active Ditto 6 run. The feed's continuation block reports whichever stage the publisher sees;
+     while it still reports an archived stage, the active run has no data yet. */
+  var D6_ACTIVE = { stage: "stage 2e", title: "100M scale-up", u0: 775, u1: 1288, dec1: 100007936 };
+  var D6_ARCHIVED = ["phase 0", "phase 1", "phase 2", "stage 2b", "stage 2c", "stage 2d"];
+  function d6Run() {
+    var D = data.d6, label = D && String(D.stage_label || "").toLowerCase();
+    if (!D || !label || D6_ARCHIVED.indexOf(label) >= 0) return { live: false, stage: D6_ACTIVE.stage, D: D };
+    var a = (D.arms || [])[0] || {};
+    return { live: true, stage: label, D: D, arm: a };
+  }
+  function d6Text() {
+    var R = d6Run();
+    if (!R.live) return R.stage + " · " + D6_ACTIVE.title + " · awaiting first update";
+    var a = R.arm, t = [R.stage];
+    if (a.u != null) t.push("update " + a.u + "/" + (a.target_u || D6_ACTIVE.u1));
+    if (a.dec != null) t.push(fmt(a.dec / 1e6, 1) + "M decisions");
+    if (a.dec_s != null) t.push(fmt(a.dec_s) + " dec/s");
+    if (a.status) t.push(String(a.status).toLowerCase());
+    return t.join(" · ");
+  }
+
+  var snap = window.DITTO_SNAPSHOT || { live: null, metrics: null, ditto6: null };
+  var data = { live: snap.live, metrics: snap.metrics, d6: snap.ditto6 || null, src: "snapshot" };
 
   /* ---------- KPIs ---------- */
   function renderKpis() {
@@ -89,8 +121,9 @@
   function renderExpKpi() {
     var X = (window.DITTO_LEDGER || []).filter(function (r) { return r.cat !== "eng"; });
     var c = function (v) { return X.filter(function (r) { return r.v === v; }).length; };
+    var n6 = X.filter(function (r) { return r.ln === "d6"; }).length;
     $("k-exp").textContent = X.length;
-    $("k-exp-s").textContent = c("promoted") + " promoted · " + c("running") + " running";
+    $("k-exp-s").textContent = n6 + " ditto 6 · " + c("promoted") + " promoted";
   }
 
   /* ---------- status strip ---------- */
@@ -101,6 +134,13 @@
   }
   function renderStatus() {
     var L = data.live, M = data.metrics;
+    var R = d6Run();
+    $("s-d6").textContent = d6Text();
+    if (R.D) {
+      var a6 = ago(R.D.updated_utc), st6 = R.live ? String(R.arm.status || "") : "";
+      $("s-d6-t").textContent = a6.txt + (a6.min > 30 ? " (stale)" : "");
+      $("d-d6").className = "dot" + (R.live && a6.min <= 30 && /train|run/i.test(st6) ? " on" : "");
+    }
     if (L) {
       var a = ago(L.updated_utc), am = L.active_model || {}, m = L.match || {};
       var stale = a.min > 30;
@@ -278,18 +318,20 @@
   }
 
   /* ---------- Fig 3: ledger ---------- */
-  var VLABEL = { promoted: "Promoted", null: "Null", failed: "Failed gate", running: "Running", baseline: "Baseline", merged: "Merged", open: "Open", parked: "Parked", shipped: "Shipped", active: "Active" };
+  var VLABEL = { promoted: "promoted", null: "null", failed: "failed gate", negative: "negative", running: "running", baseline: "baseline", merged: "merged", open: "open", parked: "parked", shipped: "shipped", active: "active" };
+  var LINEAGE = [
+    { ln: "d6", title: "ditto 6", note: "pure self-play from scratch · no Ditto 1–5 weights, pools or evals" },
+    { ln: "", title: "ditto 1–5.2", note: "archived lineage · Ditto 5.2 sealed for one held-out check before phase 4" }
+  ];
   var filter = "all", newest = true;
   function renderLedger() {
-    var rows = (window.DITTO_LEDGER || []).slice();
-    var exps = rows.filter(function (r) { return r.cat !== "eng"; });
-    var eng = rows.filter(function (r) { return r.cat === "eng"; });
-    if (newest) { exps.reverse(); eng.reverse(); }
-    rows = exps.concat(eng).filter(function (r) {
+    var all = (window.DITTO_LEDGER || []).slice();
+    var keep = function (r) {
       if (filter === "all") return true;
       if (filter === "eng") return r.cat === "eng";
+      if (filter === "failed") return r.v === "failed" || r.v === "negative";
       return r.v === filter;
-    });
+    };
     var M = data.metrics, prog = "";
     var runExp = parseInt((String((M && M.run_name) || "").match(/Exp\s*#?\s*(\d+)\b/i) || [])[1], 10);
     if (M && M.ppo && M.ppo.update != null) {
@@ -297,11 +339,22 @@
       var tm = trainingModel(M);
       prog = (tm ? tm + ": " : "") + "update " + M.ppo.update + (tgt ? "/" + tgt : "") + " · " + fmt(M.ppo.total_decisions / 1e6, 2) + "M decisions · " + ago(M.updated_utc).txt;
     }
-    document.querySelector("#ledger-t tbody").innerHTML = rows.map(function (r) {
+    var d6prog = d6Run().live ? d6Text() + (data.d6 ? " · " + ago(data.d6.updated_utc).txt : "") : "";
+    var row = function (r) {
+      var lp = r.live === "d6" ? d6prog : (r.live && prog && runExp === parseInt(r.id.replace(/\D/g, ""), 10) ? prog : "");
       return '<tr><td class="id">' + esc(r.id) + '</td><td class="dt">' + esc(r.d.slice(5).replace("-", "/")) + '</td><td class="mt">' + esc(r.m) +
-        '</td><td class="res">' + esc(r.r) + (r.live && prog && runExp === parseInt(r.id.replace(/\D/g, ""), 10) ? '<span class="liveprog">' + esc(prog) + "</span>" : "") +
+        '</td><td class="res">' + esc(r.r) + (lp ? '<span class="liveprog">' + esc(lp) + "</span>" : "") +
         '</td><td class="vdc"><span class="vd ' + esc(r.v) + '">' + esc(VLABEL[r.v] || r.v) + '</span></td><td class="tk">' + esc(r.t) + "</td></tr>";
-    }).join("") || '<tr><td colspan="6">No entries.</td></tr>';
+    };
+    var html = LINEAGE.map(function (g) {
+      var mine = all.filter(function (r) { return (r.ln || "") === g.ln; });
+      var exps = mine.filter(function (r) { return r.cat !== "eng"; }), eng = mine.filter(function (r) { return r.cat === "eng"; });
+      if (newest) { exps.reverse(); eng.reverse(); }
+      var rs = exps.concat(eng).filter(keep);
+      if (!rs.length) return "";
+      return '<tr class="grp"><th colspan="6" scope="rowgroup"><b>' + esc(g.title) + "</b> <span>" + esc(g.note) + "</span></th></tr>" + rs.map(row).join("");
+    }).join("");
+    document.querySelector("#ledger-t tbody").innerHTML = html || '<tr><td colspan="6">no entries.</td></tr>';
   }
 
   /* ---------- Fig 4: system spec ---------- */
@@ -310,25 +363,26 @@
     var am = (L && L.active_model) || {};
     var liveDps = M && M.ppo && M.ppo.dec_per_s;
     var spec = [
-      ["Simulator", "Vectorized C++ engine, continuous-refill slots: <span class=num>~62k</span> decisions/s raw rollout"],
-      ["Training throughput", "<span class=num>~2k</span> decisions/s end-to-end PPO on one A100-40GB" + (liveDps ? " (now: " + fmt(liveDps) + ")" : "")],
-      ["Policy network", "Atoms + SDPA transformer, 6L × 384d; <span class=num>10.65M</span> body / <span class=num>20.41M</span> params; 10.6 ms batch-1 CPU"],
-      ["Observation", "100% live-observable: <span class=num>322+</span> privileged simulator fields masked; card-ID and unknown-card dropout"],
-      ["Training", "Privileged DAgger from a <span class=num>26.8M</span> full-information teacher → PPO + PFSP → asymmetric PSRO-style tick–tock league (exploiter ↔ main)"],
-      ["Opponent field", "147-deck pool frozen by hash; <span class=num>77</span>-family field, weighted 50% online tournament / 50% Ranked"],
-      ["Evaluation", "Paired seat-swapped clusters, bootstrap 95% CI, pre-registered gates, fail-fast exit, sealed lockbox opponent"],
-      ["Live rating", "Opponent-adjusted Bradley–Terry Perf Elo per model; sim-to-live calibration anchor"],
-      ["Live execution", "Live client execution under the training mask; deterministic greedy policy; replay-verified input guards" + (L && L.inference_ms ? "; <span class=num>" + fmt(L.inference_ms) + " ms</span> last decision" : "")],
-      ["Checkpoint pinning", "SHA-256 pinned" + (am.checkpoint_sha256 ? ": " + esc(am.model_label || "") + " <code>" + esc(String(am.checkpoint_sha256).slice(0, 12)) + "</code>" : "") + "; provenance-bound eval reuse"]
+      ["simulator", "Vectorized C++ engine, continuous-refill slots: <span class=num>~62k</span> decisions/s raw rollout"],
+      ["training throughput", "<span class=num>~2k</span> decisions/s end-to-end PPO on one A100-40GB" + (liveDps ? " (now: " + fmt(liveDps) + ")" : "")],
+      ["policy network", "Atoms + SDPA transformer, 6L × 384d; <span class=num>10.65M</span> body / <span class=num>20.41M</span> params; 10.6 ms batch-1 CPU"],
+      ["observation", "100% live-observable: <span class=num>322+</span> privileged simulator fields masked; card-ID and unknown-card dropout"],
+      ["training", "Privileged DAgger from a <span class=num>26.8M</span> full-information teacher → PPO + PFSP → asymmetric PSRO-style tick–tock league (exploiter ↔ main)"],
+      ["opponent field", "147-deck pool frozen by hash; <span class=num>77</span>-family field, weighted 50% online tournament / 50% Ranked"],
+      ["evaluation", "Paired seat-swapped clusters, bootstrap 95% CI, pre-registered gates, fail-fast exit, sealed lockbox opponent"],
+      ["live rating", "Opponent-adjusted Bradley–Terry Perf Elo per model; sim-to-live calibration anchor"],
+      ["live execution", "Live client execution under the training mask; deterministic greedy policy; replay-verified input guards" + (L && L.inference_ms ? "; <span class=num>" + fmt(L.inference_ms) + " ms</span> last decision" : "")],
+      ["checkpoint pinning", "SHA-256 pinned" + (am.checkpoint_sha256 ? ": " + esc(am.model_label || "") + " <code>" + esc(String(am.checkpoint_sha256).slice(0, 12)) + "</code>" : "") + "; provenance-bound eval reuse"]
     ];
     $("spec").innerHTML = spec.map(function (r) { return "<div><dt>" + r[0] + "</dt><dd>" + r[1] + "</dd></div>"; }).join("");
   }
 
   function renderSrc() {
     var L = data.live, M = data.metrics;
-    $("src-state").textContent = (data.src === "live" ? "Source: live feed" : "Source: verified snapshot") +
-      (L ? " · Ranked " + String(L.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "") +
-      (M ? " · Training " + String(M.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "");
+    $("src-state").textContent = (data.src === "live" ? "source: live feed" : "source: verified snapshot") +
+      (data.d6 ? " · ditto 6 " + String(data.d6.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "") +
+      (L ? " · ranked " + String(L.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "") +
+      (M ? " · ditto 5 run " + String(M.updated_utc || "").replace("T", " ").replace("Z", " UTC") : "");
   }
 
   function renderAll() {
@@ -343,13 +397,16 @@
     });
   }
   function hydrate() {
-    Promise.allSettled([get("live.json"), get("metrics.json")]).then(function (res) {
+    Promise.allSettled([get("live.json"), get("metrics.json"), get("ditto6.json")]).then(function (res) {
       var ok = false;
       if (res[0].status === "fulfilled") {
         try { var l = normLive(res[0].value); if (l.elo && l.elo.history.length) { data.live = l; ok = true; } } catch (e) {}
       }
       if (res[1].status === "fulfilled") {
         try { data.metrics = normMetrics(res[1].value); ok = true; } catch (e) {}
+      }
+      if (res[2].status === "fulfilled") {
+        try { data.d6 = normD6(res[2].value); ok = true; } catch (e) {}
       }
       if (ok) data.src = "live";
       renderAll();
@@ -365,7 +422,7 @@
     });
   });
   $("sort").addEventListener("click", function () {
-    newest = !newest; this.textContent = newest ? "Newest first" : "Oldest first"; renderLedger();
+    newest = !newest; this.textContent = newest ? "newest first" : "oldest first"; renderLedger();
   });
   var chart = $("chart");
   chart.addEventListener("pointermove", hover);

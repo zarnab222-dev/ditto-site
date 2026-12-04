@@ -21,9 +21,7 @@
 <meta name="twitter:description" content="200+ live Arceus League games, 13 logged experiments with paired 95% CIs. Training now toward 2,000 Elo.">
 <meta name="twitter:image" content="https://ditto.zarnab.dev/assets/og.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/allo-friendly.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://gist.githubusercontent.com" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
 </head>
@@ -34,8 +32,9 @@
   <div class="mast-row">
     <h1>Ditto</h1>
     <nav class="mast-links">
-      <a href="/spread">Matchup spread</a>
-      <a href="https://ditto-tracker.vercel.app" rel="noopener">Live tracker ↗</a>
+      <a href="https://ditto6-lab.vercel.app" rel="noopener">ditto 6 lab ↗</a>
+      <a href="/spread">matchup spread</a>
+      <a href="https://ditto-tracker.vercel.app" rel="noopener">live tracker ↗</a>
       <a href="https://zarnab.dev" rel="noopener">zarnab.dev ↗</a>
     </nav>
   </div>
@@ -43,22 +42,27 @@
   <p class="wip">Training in progress. Target: <strong class="num">2,000</strong> Arceus League Elo. All numbers below are live or logged; nothing is projected.</p>
 </header>
 
-<section class="kpis" aria-label="Headline figures">
-  <div class="kpi"><span class="k">Current Elo</span><span class="v num" id="k-elo">—</span><span class="s" id="k-elo-s"></span></div>
-  <div class="kpi"><span class="k">Peak Elo</span><span class="v num" id="k-peak">—</span><span class="s" id="k-peak-s"></span></div>
-  <div class="kpi"><span class="k">To target</span><span class="v num" id="k-gap">—</span><span class="s">below 2,000</span></div>
+<section class="kpis" aria-label="headline figures">
+  <div class="kpi"><span class="k">current Elo</span><span class="v num" id="k-elo">—</span><span class="s" id="k-elo-s"></span></div>
+  <div class="kpi"><span class="k">peak Elo</span><span class="v num" id="k-peak">—</span><span class="s" id="k-peak-s"></span></div>
+  <div class="kpi"><span class="k">to target</span><span class="v num" id="k-gap">—</span><span class="s">below 2,000</span></div>
   <div class="kpi"><span class="k">Arceus games</span><span class="v num" id="k-games">—</span><span class="s" id="k-games-s"></span></div>
-  <div class="kpi"><span class="k">Experiments</span><span class="v num" id="k-exp">13</span><span class="s" id="k-exp-s"></span></div>
+  <div class="kpi"><span class="k">experiments</span><span class="v num" id="k-exp">—</span><span class="s" id="k-exp-s"></span></div>
 </section>
 
-<section class="status" aria-label="Live status" aria-live="polite">
+<section class="status" aria-label="live status" aria-live="polite">
   <div class="srow">
-    <span class="sk"><i class="dot" id="d-live"></i>Ranked</span>
+    <span class="sk"><i class="dot" id="d-d6"></i>ditto 6</span>
+    <span class="sv" id="s-d6">—</span>
+    <span class="st" id="s-d6-t"></span>
+  </div>
+  <div class="srow">
+    <span class="sk"><i class="dot" id="d-live"></i>ranked</span>
     <span class="sv" id="s-live">—</span>
     <span class="st" id="s-live-t"></span>
   </div>
   <div class="srow">
-    <span class="sk"><i class="dot" id="d-train"></i>Training</span>
+    <span class="sk"><i class="dot" id="d-train"></i>ditto 5 run</span>
     <span class="sv" id="s-train">—</span>
     <span class="st" id="s-train-t"></span>
   </div>
@@ -66,32 +70,32 @@
 
 <section class="fig" id="elo">
   <div class="fig-head">
-    <h2><span class="fn">1</span>Arceus League Elo, every Ranked game</h2>
+    <h2><span class="fn">1</span>Arceus League Elo, every ranked game</h2>
     <span class="fig-meta" id="elo-meta"></span>
   </div>
   <div class="legend" aria-hidden="true">
-    <span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" class="lg-w"/></svg>Win</span>
-    <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" class="lg-l"/></svg>Loss</span>
-    <span><svg width="18" height="10"><line x1="0" y1="5" x2="18" y2="5" class="lg-peak"/></svg>Peak</span>
-    <span class="lg-note">Bands = model generation</span>
+    <span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" class="lg-w"/></svg>win</span>
+    <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" class="lg-l"/></svg>loss</span>
+    <span><svg width="18" height="10"><line x1="0" y1="5" x2="18" y2="5" class="lg-peak"/></svg>peak</span>
+    <span class="lg-note">bands = model generation</span>
   </div>
   <div class="chart" id="chart" role="img" aria-label="Line chart of live Arceus League Elo across all Ranked games, segmented by model generation."></div>
   <details class="tview">
-    <summary>Game log (table)</summary>
-    <div class="tscroll"><table class="tbl" id="gamelog"><thead><tr><th>#</th><th>Model</th><th>Opponent</th><th class="r">Opp Elo</th><th>Result</th><th class="r">Elo</th><th class="r">Δ</th></tr></thead><tbody></tbody></table></div>
+    <summary>game log (table)</summary>
+    <div class="tscroll"><table class="tbl" id="gamelog"><thead><tr><th>#</th><th>model</th><th>opponent</th><th class="r">opp Elo</th><th>result</th><th class="r">Elo</th><th class="r">Δ</th></tr></thead><tbody></tbody></table></div>
   </details>
 </section>
 
 <section class="fig" id="ladder">
   <div class="fig-head">
-    <h2><span class="fn">2</span>Model generations, live</h2>
-    <span class="fig-meta">Perf Elo: opponent-adjusted Bradley–Terry, 95% CI</span>
+    <h2><span class="fn">2</span>model generations, live</h2>
+    <span class="fig-meta">perf Elo: opponent-adjusted Bradley–Terry, 95% ci</span>
   </div>
   <div class="tscroll">
     <table class="tbl ladder" id="ladder-t">
       <thead><tr>
-        <th>Model</th><th class="r">Games</th><th class="r">W–L</th><th class="r">WR</th>
-        <th class="r">Perf Elo</th><th class="r">95% CI</th><th class="r">Peak</th><th class="r">Net Δ</th><th>Change</th>
+        <th>model</th><th class="r">games</th><th class="r">W–L</th><th class="r">WR</th>
+        <th class="r">perf Elo</th><th class="r">95% ci</th><th class="r">peak</th><th class="r">net Δ</th><th>change</th>
       </tr></thead>
       <tbody></tbody>
     </table>
@@ -100,34 +104,34 @@
 
 <section class="fig" id="ledger">
   <div class="fig-head">
-    <h2><span class="fn">3</span>Experimental ledger</h2>
-    <span class="fig-meta">Paired, seat-swapped evals. Δ in win-rate pp or Elo, 95% CI.</span>
+    <h2><span class="fn">3</span>experimental ledger</h2>
+    <span class="fig-meta">paired, seat-swapped evals · Δ in win-rate pp or Elo, 95% ci</span>
   </div>
-  <div class="filters" role="toolbar" aria-label="Filter ledger">
-    <button type="button" data-f="all" aria-pressed="true">All</button>
-    <button type="button" data-f="promoted" aria-pressed="false">Promoted</button>
-    <button type="button" data-f="null" aria-pressed="false">Null</button>
-    <button type="button" data-f="failed" aria-pressed="false">Failed gate</button>
-    <button type="button" data-f="running" aria-pressed="false">Running</button>
-    <button type="button" data-f="eng" aria-pressed="false">Engineering</button>
-    <button type="button" class="sort" id="sort" aria-label="Toggle sort order">Newest first</button>
+  <div class="filters" role="toolbar" aria-label="filter ledger">
+    <button type="button" data-f="all" aria-pressed="true">all</button>
+    <button type="button" data-f="promoted" aria-pressed="false">promoted</button>
+    <button type="button" data-f="null" aria-pressed="false">null</button>
+    <button type="button" data-f="failed" aria-pressed="false">failed / negative</button>
+    <button type="button" data-f="running" aria-pressed="false">running</button>
+    <button type="button" data-f="eng" aria-pressed="false">engineering</button>
+    <button type="button" class="sort" id="sort" aria-label="toggle sort order">newest first</button>
   </div>
   <table class="tbl ledger" id="ledger-t">
-    <thead><tr><th>ID</th><th>Date</th><th>Method</th><th>Key result</th><th>Verdict</th><th>Takeaway</th></tr></thead>
+    <thead><tr><th>id</th><th>date</th><th>method</th><th>key result</th><th>verdict</th><th>takeaway</th></tr></thead>
     <tbody></tbody>
   </table>
 </section>
 
 <section class="fig" id="system">
   <div class="fig-head">
-    <h2><span class="fn">4</span>System</h2>
+    <h2><span class="fn">4</span>system</h2>
     <span class="fig-meta" id="sys-meta"></span>
   </div>
   <dl class="spec" id="spec"></dl>
 </section>
 
 <footer class="foot">
-  <p>Live figures refresh every 60 s from the telemetry feed; a verified snapshot renders offline. Full live telemetry: <a href="https://ditto-tracker.vercel.app" rel="noopener">ditto-tracker.vercel.app</a>. Experiment IDs refer to a private lab notebook. Started 2026-11-27.</p>
+  <p>Live figures refresh every 60 s from the telemetry feed; a verified snapshot renders offline. Full live telemetry: <a href="https://ditto-tracker.vercel.app" rel="noopener">ditto-tracker.vercel.app</a> · ditto 6 lab: <a href="https://ditto6-lab.vercel.app" rel="noopener">ditto6-lab.vercel.app</a>. Experiment IDs refer to a private lab notebook. Started 2026-11-27.</p>
   <p id="src-state" class="src"></p>
 </footer>
 
