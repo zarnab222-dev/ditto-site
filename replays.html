@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ditto 6 replays</title>
+<meta name="description" content="step through ditto 6 self-play games, with the policy and value at every decision.">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ditto.zarnab.dev/replays">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ditto">
+<meta property="og:url" content="https://ditto.zarnab.dev/replays">
+<meta property="og:title" content="Ditto 6 replays">
+<meta property="og:description" content="self-play games with the policy and value at every decision.">
+<meta property="og:image" content="https://ditto.zarnab.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/allo-friendly.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/replays.css">
+</head>
+<body class="rp">
+
+<header class="rp-top">
+  <div class="rp-top-row">
+    <a class="rp-back" href="/">← ditto</a>
+    <h1 class="rp-h1">replays</h1>
+    <label class="rp-sel">
+      <span class="sr">match</span>
+      <select id="match" aria-label="choose a match"></select>
+    </label>
+    <div class="rp-toggles" role="group" aria-label="view options">
+      <button type="button" class="tg" id="tg-skip" aria-pressed="true" title="skip steps with only one legal action">skip forced</button>
+      <button type="button" class="tg" id="tg-hands" aria-pressed="true" title="show both hands">open hands</button>
+      <button type="button" class="tg" id="tg-drawer" aria-pressed="true" title="policy and value drawer (d)">rl drawer</button>
+      <button type="button" class="tg tg-theme" id="tg-theme" aria-label="theme: system" title="theme">◐</button>
+    </div>
+  </div>
+  <p class="rp-sim"><span class="tag-sim">simulation</span> <span id="model-line">Ditto 6 · Stage 2E Med (3.2M) · u900 · 49.2M decisions · pure from-scratch self-play · greedy served-mask eval</span></p>
+  <p class="rp-match" id="match-sum" aria-live="polite"></p>
+</header>
+
+<main class="rp-main" id="main">
+  <section class="rp-stage" aria-label="board">
+    <div class="table" id="table">
+      <div class="side side-p1" id="side-1"></div>
+      <div class="mid" id="mid" aria-live="polite"></div>
+      <div class="side side-p0" id="side-0"></div>
+    </div>
+
+    <div class="ctl" role="toolbar" aria-label="playback">
+      <div class="ctl-btns">
+        <button type="button" id="b-first" title="first decision" aria-label="first decision">⏮</button>
+        <button type="button" id="b-prev" title="previous (←)" aria-label="previous decision">◀</button>
+        <button type="button" id="b-play" class="play" title="play / pause (space)" aria-label="play">▶ play</button>
+        <button type="button" id="b-next" title="next (→)" aria-label="next decision">▶</button>
+        <button type="button" id="b-turn" title="next turn (t)" aria-label="jump to next turn">⏭ turn</button>
+        <button type="button" id="b-end" title="last decision" aria-label="last decision">⏭ end</button>
+        <label class="spd"><span class="sr">speed</span>
+          <select id="speed" aria-label="seconds per step">
+            <option value="400">0.4s</option>
+            <option value="800" selected>0.8s</option>
+            <option value="1400">1.4s</option>
+          </select>
+        </label>
+      </div>
+      <div class="ctl-scrub">
+        <input type="range" id="scrub" min="0" max="0" value="0" aria-label="scrub decisions">
+        <span class="pos num" id="pos">— / —</span>
+      </div>
+      <p class="keys">space play · ← → step · t next turn · d drawer</p>
+    </div>
+  </section>
+
+  <aside class="drawer" id="drawer" aria-label="policy and value">
+    <div class="dr-sec">
+      <div class="dr-head"><h2>P0 win probability</h2><span class="dr-meta" id="v-read"></span></div>
+      <div class="wp" id="wp" role="img" aria-label="value estimate of P0 win probability across every decision; click to jump"></div>
+      <div class="wp-key"><span><i class="k-line"></i>value head, P0 view</span><span><i class="k-par"></i>50%</span><span><i class="k-cur"></i>now</span></div>
+    </div>
+    <div class="dr-sec">
+      <div class="dr-head"><h2>policy · top legal actions</h2><span class="dr-meta" id="pol-meta"></span></div>
+      <ol class="pol" id="pol"></ol>
+    </div>
+    <div class="dr-sec dr-log">
+      <div class="dr-head"><h2>move log</h2><span class="dr-meta" id="log-meta"></span></div>
+      <ol class="log" id="log"></ol>
+    </div>
+  </aside>
+</main>
+
+<footer class="rp-foot">
+  <p>both seats are the same checkpoint playing itself (greedy, served legal-action mask). one game per pairing: the first uncensored seed with 40–280 decisions, not picked for quality. value = the model's own win estimate, not ground truth. cards are drawn from game state only; no card art.</p>
+  <p><a href="/">ditto.zarnab.dev</a> · <a href="/spread">matchup spread</a></p>
+</footer>
+
+<script src="/assets/replays.js"></script>
+</body>
+</html>

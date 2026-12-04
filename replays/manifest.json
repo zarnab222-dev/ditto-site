@@ -1,0 +1,109 @@
+{
+  "schema": "ditto6.static_replays.v1",
+  "model": "Ditto 6 \u00b7 Stage 2E Med (3.2M) \u00b7 u900 \u00b7 49.2M decisions",
+  "note": "pure from-scratch self-play \u00b7 greedy served-mask evaluation \u00b7 zero legacy weights",
+  "matches": [
+    {
+      "id": "tord-dragapult-mirror",
+      "file": "/replays/tord-dragapult-mirror.json",
+      "title": "Tord Dragapult mirror",
+      "deck0Name": "Tord Dragapult",
+      "deck1Name": "Tord Dragapult",
+      "mirror": true,
+      "seed": 424242,
+      "winner": 1,
+      "decisions": 142,
+      "turns": 12,
+      "finalPrizes": [
+        5,
+        0
+      ],
+      "sizeKb": 301.5
+    },
+    {
+      "id": "hammerpult-mirror",
+      "file": "/replays/hammerpult-mirror.json",
+      "title": "Hedrick Hammerpult mirror",
+      "deck0Name": "Hedrick Hammerpult",
+      "deck1Name": "Hedrick Hammerpult",
+      "mirror": true,
+      "seed": 424245,
+      "winner": 0,
+      "decisions": 235,
+      "turns": 17,
+      "finalPrizes": [
+        0,
+        1
+      ],
+      "sizeKb": 578.8
+    },
+    {
+      "id": "dragapult-dusknoir-mirror",
+      "file": "/replays/dragapult-dusknoir-mirror.json",
+      "title": "Dragapult Dusknoir mirror",
+      "deck0Name": "Dragapult Dusknoir",
+      "deck1Name": "Dragapult Dusknoir",
+      "mirror": true,
+      "seed": 424251,
+      "winner": 1,
+      "decisions": 141,
+      "turns": 14,
+      "finalPrizes": [
+        1,
+        0
+      ],
+      "sizeKb": 295.2
+    },
+    {
+      "id": "dragapult-vs-mega-lucario",
+      "file": "/replays/dragapult-vs-mega-lucario.json",
+      "title": "Tord Dragapult vs Mega Lucario",
+      "deck0Name": "Tord Dragapult",
+      "deck1Name": "Mega Lucario Hariyama",
+      "mirror": false,
+      "seed": 424261,
+      "winner": 0,
+      "decisions": 162,
+      "turns": 15,
+      "finalPrizes": [
+        0,
+        2
+      ],
+      "sizeKb": 351.7
+    },
+    {
+      "id": "mewtwo-vs-grimmsnarl",
+      "file": "/replays/mewtwo-vs-grimmsnarl.json",
+      "title": "Rocket's Mewtwo ex vs Grimmsnarl",
+      "deck0Name": "Rocket's Mewtwo ex",
+      "deck1Name": "Grimmsnarl Froslass",
+      "mirror": false,
+      "seed": 424271,
+      "winner": 1,
+      "decisions": 154,
+      "turns": 14,
+      "finalPrizes": [
+        3,
+        0
+      ],
+      "sizeKb": 385.7
+    },
+    {
+      "id": "zoroark-vs-mega-absol",
+      "file": "/replays/zoroark-vs-mega-absol.json",
+      "title": "N's Zoroark vs Mega Absol Box",
+      "deck0Name": "N's Zoroark",
+      "deck1Name": "Mega Absol Box",
+      "mirror": false,
+      "seed": 424281,
+      "winner": 1,
+      "decisions": 136,
+      "turns": 22,
+      "finalPrizes": [
+        3,
+        0
+      ],
+      "sizeKb": 372.5
+    }
+  ]
+}
