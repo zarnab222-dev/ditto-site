@@ -311,3 +311,33 @@ body.rp { font-size: 14px; }
 
 .rp-match .muted { color: var(--ink-3); }
 .rp-match .sep { color: var(--ink-3); margin: 0 2px; }
+
+/* Limitless card art mode */
+.card.has-art { padding: 4px; gap: 4px; min-height: 0; }
+.card.has-art.active { width: 158px; min-height: 0; padding: 5px; gap: 5px; }
+.card.has-art .artbox { position: relative; width: 100%; aspect-ratio: 63 / 88; border-radius: 4px; overflow: hidden; background: var(--card-2); }
+.card.has-art .artbox img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card.has-art .artbox .ens { position: absolute; left: 4px; right: 4px; bottom: 4px; display: flex; flex-wrap: wrap; gap: 3px; margin: 0; padding: 2px 3px; border-radius: 4px; background: rgba(14, 14, 13, 0.72); backdrop-filter: blur(2px); }
+.card.has-art .hud { display: flex; flex-direction: column; gap: 3px; padding: 0 2px 1px; min-width: 0; }
+.card.has-art .hpl { font-size: 10.5px; gap: 4px; }
+.card.has-art .hpl > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); font-weight: 600; }
+.card.has-art .hpl b { font-size: 11.5px; }
+.card.has-art.active .hpl b { font-size: 13px; }
+.card.has-art .tool { font-size: 9.5px; padding-top: 2px; }
+.slot { min-height: 168px; }
+.slot.active { width: 158px; min-height: 242px; }
+
+.mc.has-art { width: 72px; height: 100px; padding: 0; border-radius: 5px; overflow: hidden; background: var(--card-2); cursor: zoom-in; transition: transform .12s ease, border-color .12s ease; }
+.mc.has-art:hover { transform: translateY(-3px); border-color: var(--ink); }
+.mc.has-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-zoom] { cursor: zoom-in; }
+
+.zoom { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 252px; aspect-ratio: 63 / 88; border-radius: 10px; overflow: hidden; border: 1.5px solid var(--ink); background: var(--card); box-shadow: 0 18px 48px rgba(0, 0, 0, 0.52); pointer-events: none; }
+.zoom img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 720px) {
+  .card.has-art.active, .slot.active { width: 136px; }
+  .slot { min-height: 112px; }
+  .mc.has-art { width: 58px; height: 81px; }
+  .zoom { display: none !important; }
+}

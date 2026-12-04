@@ -11,11 +11,18 @@
   var ENERGY_LETTERS = 'RWGLPFDMNCY';
 
   var S = {
-    manifest: null, match: null, steps: [], vis: [], vi: 0,
+    manifest: null, art: {}, match: null, steps: [], vis: [], vi: 0,
     playing: false, timer: null, speed: 800,
     skip: true, hands: true, drawer: true,
     kinds: null, cache: {}, lastIdx: -1, loadToken: 0
   };
+
+  function normName(s) {
+    return String(s == null ? '' : s).replace(/[’'`]/g, "'").trim().toLowerCase();
+  }
+  function artOf(name) {
+    return S.art[normName(name)] || null;
+  }
 
   /* ---------- storage (per-viewer convenience only) ---------- */
   function store(k, v) { try { if (v === undefined) return localStorage.getItem('ditto-rp-' + k); localStorage.setItem('ditto-rp-' + k, v); } catch (e) { return null; } return null; }
@@ -95,17 +102,35 @@
     var hp = m.hp != null ? m.hp : (m.maxHp || 0) - (m.dmg || 0);
     var max = m.maxHp || hp || 1;
     var frac = Math.max(0, Math.min(1, hp / max));
-    var h = '<div class="card p' + seat + (opts.active ? ' active' : '') + (opts.hit ? ' hit' : '') + '" title="' + esc(m.name) + ' · hp ' + hp + '/' + max + '">';
+    var a = artOf(m.name);
+    var zAttr = a ? ' data-zoom="' + esc(a.lg || a.sm) + '" data-zname="' + esc(m.name) + '"' : '';
+    var h = '<div class="card p' + seat + (opts.active ? ' active' : '') + (a ? ' has-art' : '') + (opts.hit ? ' hit' : '') + '"' + zAttr + ' title="' + esc(m.name) + ' · hp ' + hp + '/' + max + '">';
     if (m.new) h += '<span class="newt">new</span>';
     if (m.dmg > 0) h += '<span class="dmg" title="damage">' + m.dmg + '</span>';
-    h += '<div class="nm">' + cardName(m.name) + '</div>';
-    h += '<div class="hpl"><span>hp</span><span><b>' + hp + '</b><span class="mx"> / ' + max + '</span></span></div>';
-    h += '<div class="hpbar' + (frac <= 1 / 3 ? ' low' : '') + '"><i style="width:' + (frac * 100).toFixed(1) + '%"></i></div>';
-    if (opts.status && opts.status.length) {
-      h += '<div class="sts">' + opts.status.map(function (s) { return '<span class="st-pill">' + esc(s) + '</span>'; }).join('') + '</div>';
+    if (a) {
+      h += '<div class="artbox"><img src="' + esc(a.sm) + '" alt="' + esc(m.name) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+      if (m.energies && m.energies.length) {
+        h += '<div class="ens">' + m.energies.map(function (e) { return pip(energyLetter(e)); }).join('') + '</div>';
+      }
+      h += '</div>';
+      h += '<div class="hud">';
+      h += '<div class="hpl"><span>' + esc(m.name) + '</span><span><b>' + hp + '</b><span class="mx">/' + max + '</span></span></div>';
+      h += '<div class="hpbar' + (frac <= 1 / 3 ? ' low' : '') + '"><i style="width:' + (frac * 100).toFixed(1) + '%"></i></div>';
+      if (opts.status && opts.status.length) {
+        h += '<div class="sts">' + opts.status.map(function (s) { return '<span class="st-pill">' + esc(s) + '</span>'; }).join('') + '</div>';
+      }
+      if (m.tools && m.tools.length) h += '<div class="tool" title="' + esc(m.tools.map(function (t) { return t.name; }).join(', ')) + '">' + esc(m.tools.map(function (t) { return t.name; }).join(', ')) + '</div>';
+      h += '</div>';
+    } else {
+      h += '<div class="nm">' + cardName(m.name) + '</div>';
+      h += '<div class="hpl"><span>hp</span><span><b>' + hp + '</b><span class="mx"> / ' + max + '</span></span></div>';
+      h += '<div class="hpbar' + (frac <= 1 / 3 ? ' low' : '') + '"><i style="width:' + (frac * 100).toFixed(1) + '%"></i></div>';
+      if (opts.status && opts.status.length) {
+        h += '<div class="sts">' + opts.status.map(function (s) { return '<span class="st-pill">' + esc(s) + '</span>'; }).join('') + '</div>';
+      }
+      if (m.tools && m.tools.length) h += '<div class="tool" title="' + esc(m.tools.map(function (t) { return t.name; }).join(', ')) + '">' + esc(m.tools.map(function (t) { return t.name; }).join(', ')) + '</div>';
+      h += '<div class="ens">' + (m.energies || []).map(function (e) { return pip(energyLetter(e)); }).join('') + '</div>';
     }
-    if (m.tools && m.tools.length) h += '<div class="tool" title="' + esc(m.tools.map(function (t) { return t.name; }).join(', ')) + '">' + esc(m.tools.map(function (t) { return t.name; }).join(', ')) + '</div>';
-    h += '<div class="ens">' + (m.energies || []).map(function (e) { return pip(energyLetter(e)); }).join('') + '</div>';
     return h + '</div>';
   }
 
@@ -115,6 +140,10 @@
       return '<div class="hand" aria-label="' + hand.length + ' hidden cards">' + hand.map(function () { return '<div class="mc back"><span>?</span></div>'; }).join('') + '</div>';
     }
     return '<div class="hand">' + hand.map(function (c) {
+      var a = artOf(c.name);
+      if (a) {
+        return '<div class="mc has-art" data-zoom="' + esc(a.lg || a.sm) + '" data-zname="' + esc(c.name) + '" title="' + esc(c.name) + '"><img src="' + esc(a.sm) + '" alt="' + esc(c.name) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>';
+      }
       var k = kindOf(c.name);
       if (k === 'energy') {
         var L = (/\{([A-Z])\}/.exec(c.name) || [])[1] || 'C';
@@ -158,7 +187,9 @@
     h += '<div class="row"><span>hand</span><b>' + (p.hand || []).length + '</b></div>';
     var recent = (p.discardRecent || []).slice().reverse();
     h += '<div class="disc"><div class="row"><span>discard</span><b>' + (p.discardCount || 0) + '</b></div>';
-    h += p.discardTop ? '<span class="chip" title="recent: ' + esc(recent.join(' · ')) + '">' + cardName(p.discardTop.name) + '</span>' : '<span class="chip muted">empty</span>';
+    var dtArt = p.discardTop ? artOf(p.discardTop.name) : null;
+    var dtZoom = dtArt ? ' data-zoom="' + esc(dtArt.lg || dtArt.sm) + '" data-zname="' + esc(p.discardTop.name) + '"' : '';
+    h += p.discardTop ? '<span class="chip"' + dtZoom + ' title="recent: ' + esc(recent.join(' · ')) + '">' + cardName(p.discardTop.name) + '</span>' : '<span class="chip muted">empty</span>';
     h += '</div></div>';
 
     var act = (p.active || [])[0];
@@ -194,7 +225,11 @@
     h += '<div class="prompt">' + (over ? '<span>game over</span>' : seatHTML(st.seat) + '<span>' + esc(st.promptType) + ' · ' + esc(st.promptContext) + '</span><span>' + st.nLegal + ' legal</span>' + (st.nLegal <= 1 ? '<span class="forced">forced</span>' : '')) + '</div>';
     h += '<div class="chosen' + (over ? ' over' : '') + '">' + fmtLabel(st.chosenLabel) + (cp != null && !over ? '<span class="pr">p ' + pct(cp, cp < 0.995 && cp > 0.005 ? 0 : 1) + '</span>' : '') + '</div>';
     h += '</div><div class="flags">';
-    if (b.stadium && b.stadium.name) h += '<span class="flag stad">' + esc(b.stadium.name) + '</span>';
+    if (b.stadium && b.stadium.name) {
+      var stArt = artOf(b.stadium.name);
+      var stZoom = stArt ? ' data-zoom="' + esc(stArt.lg || stArt.sm) + '" data-zname="' + esc(b.stadium.name) + '"' : '';
+      h += '<span class="flag stad"' + stZoom + '>' + esc(b.stadium.name) + '</span>';
+    }
     if (b.turn > 0) {
       h += '<span class="flag' + (b.supporterPlayed ? ' used' : '') + '" title="supporter played this turn">supporter</span>';
       h += '<span class="flag' + (b.energyAttached ? ' used' : '') + '" title="energy attached this turn">energy</span>';
@@ -535,6 +570,25 @@
       else if (k === 'End') { e.preventDefault(); setPlaying(false); go(S.vis.length - 1); }
     });
 
+    var tbl = $('table'), zm = $('zoom');
+    if (tbl && zm) {
+      var hideZoom = function () { zm.hidden = true; };
+      tbl.addEventListener('pointerover', function (e) {
+        if (e.pointerType === 'touch') return;
+        var el = e.target.closest ? e.target.closest('[data-zoom]') : null;
+        if (!el) return;
+        var src = el.getAttribute('data-zoom'), nm = el.getAttribute('data-zname') || '';
+        if (!src) return;
+        zm.innerHTML = '<img src="' + esc(src) + '" alt="' + esc(nm) + '" referrerpolicy="no-referrer">';
+        zm.hidden = false;
+      });
+      tbl.addEventListener('pointerout', function (e) {
+        var el = e.target.closest ? e.target.closest('[data-zoom]') : null;
+        if (el && (!e.relatedTarget || !el.contains(e.relatedTarget))) hideZoom();
+      });
+      tbl.addEventListener('pointerleave', hideZoom);
+    }
+
     var rt = null;
     var onResize = function () { clearTimeout(rt); rt = setTimeout(function () { renderCurve(); }, 80); };
     if (window.ResizeObserver) new ResizeObserver(onResize).observe(wp);
@@ -555,10 +609,15 @@
     bind();
     setDrawer(wide);
     $('mid').innerHTML = '<div class="loading">loading replays…</div>';
-    fetch('/replays/manifest.json').then(function (r) {
-      if (!r.ok) throw new Error('http ' + r.status);
-      return r.json();
-    }).then(function (man) {
+    Promise.all([
+      fetch('/replays/manifest.json').then(function (r) {
+        if (!r.ok) throw new Error('http ' + r.status);
+        return r.json();
+      }),
+      fetch('/replays/card-art.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    ]).then(function (res) {
+      var man = res[0];
+      S.art = res[1] || {};
       S.manifest = man;
       fillSelect();
       var h = readHash();
