@@ -1,8 +1,153 @@
 {
+  "aarune": {
+    "printing": "DLR-89",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_089_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_089_R_EN_LG.png"
+  },
+  "abra": {
+    "printing": "TWM-80",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_080_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_080_R_EN_LG.png"
+  },
+  "academy at night": {
+    "printing": "SFA-54",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_054_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_054_R_EN_LG.png"
+  },
+  "accompanying flute": {
+    "printing": "TWM-142",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_142_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_142_R_EN_LG.png"
+  },
+  "acerola's mischief": {
+    "printing": "MEG-113",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_113_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_113_R_EN_LG.png"
+  },
+  "adventure lantern": {
+    "printing": "DLR-90",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_090_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_090_R_EN_LG.png"
+  },
+  "aegislash": {
+    "printing": "POR-58",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_058_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_058_R_EN_LG.png"
+  },
   "air balloon": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_181_R_EN_LG.png",
     "printing": "ASC-181",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_181_R_EN_SM.png"
+  },
+  "alakazam": {
+    "printing": "TWM-82",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_082_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_082_R_EN_LG.png"
+  },
+  "ampharos": {
+    "printing": "CRI-29",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_029_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_029_R_EN_LG.png"
+  },
+  "amulet of hope": {
+    "printing": "SSP-162",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_162_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_162_R_EN_LG.png"
+  },
+  "annihilape": {
+    "printing": "PBL-41",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_041_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_041_R_EN_LG.png"
+  },
+  "applin": {
+    "printing": "TWM-126",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_126_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_126_R_EN_LG.png"
+  },
+  "arboliva ex": {
+    "printing": "DRI-23",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_023_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_023_R_EN_LG.png"
+  },
+  "archaludon ex": {
+    "printing": "SSP-130",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_130_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_130_R_EN_LG.png"
+  },
+  "area zero underdepths": {
+    "printing": "SCR-131",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_131_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_131_R_EN_LG.png"
+  },
+  "az's tranquility": {
+    "printing": "CRI-76",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_076_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_076_R_EN_LG.png"
+  },
+  "azumarill ex": {
+    "printing": "ASC-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_084_R_EN_LG.png"
+  },
+  "azurill": {
+    "printing": "DLR-80",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_080_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_080_R_EN_LG.png"
+  },
+  "banette": {
+    "printing": "PBL-34",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_034_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_034_R_EN_LG.png"
+  },
+  "barbaracle": {
+    "printing": "POR-43",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_043_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_043_R_EN_LG.png"
+  },
+  "basic dark energy": {
+    "printing": "MEE-15",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_LG.png"
+  },
+  "basic darkness energy": {
+    "printing": "MEE-15",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_LG.png"
+  },
+  "basic fighting energy": {
+    "printing": "MEE-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_014_R_EN_LG.png"
+  },
+  "basic fire energy": {
+    "printing": "MEE-10",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_010_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_010_R_EN_LG.png"
+  },
+  "basic grass energy": {
+    "printing": "MEE-9",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_009_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_009_R_EN_LG.png"
+  },
+  "basic lightning energy": {
+    "printing": "MEE-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_LG.png"
+  },
+  "basic metal energy": {
+    "printing": "MEE-16",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_LG.png"
+  },
+  "basic psychic energy": {
+    "printing": "MEE-13",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_013_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_013_R_EN_LG.png"
+  },
+  "basic water energy": {
+    "printing": "MEE-11",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_LG.png"
   },
   "basic {d} energy": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVE/SVE_007_R_EN_LG.png",
@@ -19,6 +164,16 @@
     "printing": "SVE-1",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVE/SVE_001_R_EN_SM.png"
   },
+  "basic {l} energy": {
+    "printing": "MEE-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_LG.png"
+  },
+  "basic {m} energy": {
+    "printing": "MEE-16",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_LG.png"
+  },
   "basic {p} energy": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVE/SVE_005_R_EN_LG.png",
     "printing": "SVE-5",
@@ -29,20 +184,120 @@
     "printing": "SVE-2",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVE/SVE_002_R_EN_SM.png"
   },
+  "basic {w} energy": {
+    "printing": "MEE-11",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_LG.png"
+  },
+  "battle cage": {
+    "printing": "PFL-85",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_085_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_085_R_EN_LG.png"
+  },
+  "bayleef": {
+    "printing": "MEG-9",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_009_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_009_R_EN_LG.png"
+  },
+  "beedrill ex": {
+    "printing": "CRI-3",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_003_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_003_R_EN_LG.png"
+  },
+  "beldum": {
+    "printing": "TEF-113",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png"
+  },
+  "binacle": {
+    "printing": "POR-42",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_042_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_042_R_EN_LG.png"
+  },
   "binding mochi": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_095_R_EN_LG.png",
     "printing": "PRE-95",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_095_R_EN_SM.png"
+  },
+  "black belt's training": {
+    "printing": "JTG-143",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_143_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_143_R_EN_LG.png"
+  },
+  "blaziken ex": {
+    "printing": "JTG-24",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_024_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_024_R_EN_LG.png"
+  },
+  "bloodmoon ursaluna": {
+    "printing": "PRE-54",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_054_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_054_R_EN_LG.png"
+  },
+  "bloodmoon ursaluna ex": {
+    "printing": "TWM-141",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_141_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_141_R_EN_LG.png"
+  },
+  "blowtorch": {
+    "printing": "PFL-86",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_086_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_086_R_EN_LG.png"
+  },
+  "boomerang energy": {
+    "printing": "TWM-166",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_166_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_166_R_EN_LG.png"
   },
   "boss's orders": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_114_R_EN_LG.png",
     "printing": "MEG-114",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_114_R_EN_SM.png"
   },
+  "bouffalant": {
+    "printing": "SCR-119",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_119_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_119_R_EN_LG.png"
+  },
   "brave bangle": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_080_R_EN_LG.png",
     "printing": "WHT-80",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_080_R_EN_SM.png"
+  },
+  "briar": {
+    "printing": "SCR-132",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_132_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_132_R_EN_LG.png"
+  },
+  "brilliant blender": {
+    "printing": "SSP-164",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_164_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_164_R_EN_LG.png"
+  },
+  "brock's scouting": {
+    "printing": "JTG-146",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_146_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_146_R_EN_LG.png"
+  },
+  "bronzong": {
+    "printing": "TEF-69",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_069_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_069_R_EN_LG.png"
+  },
+  "bronzor": {
+    "printing": "TEF-170",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_170_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_170_R_EN_LG.png"
+  },
+  "brute bonnet": {
+    "printing": "TWM-118",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_118_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_118_R_EN_LG.png"
+  },
+  "bubbly water energy": {
+    "printing": "CRI-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_084_R_EN_LG.png"
   },
   "buddy-buddy poffin": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_144_R_EN_LG.png",
@@ -53,6 +308,131 @@
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_016_R_EN_LG.png",
     "printing": "ASC-16",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_016_R_EN_SM.png"
+  },
+  "bug catching set": {
+    "printing": "TWM-143",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_143_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_143_R_EN_LG.png"
+  },
+  "bulbasaur": {
+    "printing": "MEG-1",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_001_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_001_R_EN_LG.png"
+  },
+  "buneary": {
+    "printing": "MEG-107",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_107_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_107_R_EN_LG.png"
+  },
+  "cacnea": {
+    "printing": "DLR-4",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_004_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_004_R_EN_LG.png"
+  },
+  "cacturne": {
+    "printing": "DLR-5",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_005_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_005_R_EN_LG.png"
+  },
+  "canari": {
+    "printing": "ASC-185",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_185_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_185_R_EN_LG.png"
+  },
+  "carmine": {
+    "printing": "TWM-145",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_145_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_145_R_EN_LG.png"
+  },
+  "carvanha": {
+    "printing": "PFL-60",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_060_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_060_R_EN_LG.png"
+  },
+  "celebi": {
+    "printing": "MEG-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_012_R_EN_LG.png"
+  },
+  "ceruledge ex": {
+    "printing": "SSP-36",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_036_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_036_R_EN_LG.png"
+  },
+  "chandelure": {
+    "printing": "TWM-38",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_038_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_038_R_EN_LG.png"
+  },
+  "charcadet": {
+    "printing": "SSP-32",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_032_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_032_R_EN_LG.png"
+  },
+  "charmander": {
+    "printing": "PFL-11",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_011_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_011_R_EN_LG.png"
+  },
+  "charmeleon": {
+    "printing": "PFL-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_012_R_EN_LG.png"
+  },
+  "chi-yu": {
+    "printing": "TWM-39",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_039_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_039_R_EN_LG.png"
+  },
+  "chien-pao": {
+    "printing": "SSP-56",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_056_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_056_R_EN_LG.png"
+  },
+  "chikorita": {
+    "printing": "MEG-8",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_008_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_008_R_EN_LG.png"
+  },
+  "cinccino ex": {
+    "printing": "CRI-73",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_073_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_073_R_EN_LG.png"
+  },
+  "cinderace": {
+    "printing": "MEG-28",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_028_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_028_R_EN_LG.png"
+  },
+  "ciphermaniac's codebreaking": {
+    "printing": "TEF-145",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_145_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_145_R_EN_LG.png"
+  },
+  "clemont's quick wit": {
+    "printing": "SSP-167",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_167_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_167_R_EN_LG.png"
+  },
+  "colress's tenacity": {
+    "printing": "SFA-57",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_057_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_057_R_EN_LG.png"
+  },
+  "combusken": {
+    "printing": "DRI-41",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_041_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_041_R_EN_LG.png"
+  },
+  "comfey": {
+    "printing": "SCR-63",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_063_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_063_R_EN_LG.png"
+  },
+  "community center": {
+    "printing": "TWM-146",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_146_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_146_R_EN_LG.png"
   },
   "cornerstone mask ogerpon ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_112_R_EN_LG.png",
@@ -74,30 +454,150 @@
     "printing": "POR-71",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_071_R_EN_SM.png"
   },
+  "crustle": {
+    "printing": "DRI-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_012_R_EN_LG.png"
+  },
+  "custom vest": {
+    "printing": "DLR-91",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_091_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_091_R_EN_LG.png"
+  },
+  "cynthia's gabite": {
+    "printing": "DRI-103",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_103_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_103_R_EN_LG.png"
+  },
+  "cynthia's garchomp ex": {
+    "printing": "DRI-104",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_104_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_104_R_EN_LG.png"
+  },
+  "cynthia's gible": {
+    "printing": "DRI-102",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_102_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_102_R_EN_LG.png"
+  },
+  "cynthia's power weight": {
+    "printing": "DRI-162",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_162_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_162_R_EN_LG.png"
+  },
+  "cynthia's roselia": {
+    "printing": "DRI-7",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_007_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_007_R_EN_LG.png"
+  },
+  "cynthia's roserade": {
+    "printing": "DRI-8",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_008_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_008_R_EN_LG.png"
+  },
+  "cynthia's spiritomb": {
+    "printing": "DRI-129",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_129_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_129_R_EN_LG.png"
+  },
   "cyrano": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_170_R_EN_LG.png",
     "printing": "SSP-170",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_170_R_EN_SM.png"
+  },
+  "dark bell": {
+    "printing": "PBL-75",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_075_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_075_R_EN_LG.png"
+  },
+  "dark energy": {
+    "printing": "MEE-15",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_LG.png"
+  },
+  "darkness energy": {
+    "printing": "MEE-15",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_LG.png"
+  },
+  "dartrix": {
+    "printing": "POR-11",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_011_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_011_R_EN_LG.png"
   },
   "dawn": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_087_R_EN_LG.png",
     "printing": "PFL-87",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_087_R_EN_SM.png"
   },
+  "decidueye ex": {
+    "printing": "POR-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_012_R_EN_LG.png"
+  },
+  "dedenne": {
+    "printing": "SSP-87",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_087_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_087_R_EN_LG.png"
+  },
+  "deino": {
+    "printing": "SSP-117",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_117_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_117_R_EN_LG.png"
+  },
+  "dewgong": {
+    "printing": "POR-19",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_019_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_019_R_EN_LG.png"
+  },
+  "dhelmise": {
+    "printing": "PBL-39",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_039_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_039_R_EN_LG.png"
+  },
+  "dipplin": {
+    "printing": "TWM-18",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_018_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_018_R_EN_LG.png"
+  },
+  "dolliv": {
+    "printing": "DRI-22",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_022_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_022_R_EN_LG.png"
+  },
+  "doublade": {
+    "printing": "POR-57",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_057_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_057_R_EN_LG.png"
+  },
   "dragapult ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_130_R_EN_LG.png",
     "printing": "TWM-130",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_130_R_EN_SM.png"
+  },
+  "dragonair": {
+    "printing": "ASC-151",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_151_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_151_R_EN_LG.png"
   },
   "drakloak": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_129_R_EN_LG.png",
     "printing": "TWM-129",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_129_R_EN_SM.png"
   },
+  "dratini": {
+    "printing": "ASC-150",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_150_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_150_R_EN_LG.png"
+  },
   "dreepy": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_128_R_EN_LG.png",
     "printing": "TWM-128",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_128_R_EN_SM.png"
+  },
+  "drilbur": {
+    "printing": "TEF-85",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_085_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_085_R_EN_LG.png"
   },
   "dudunsparce": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_129_R_EN_LG.png",
@@ -114,10 +614,20 @@
     "printing": "TEF-128",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_128_R_EN_SM.png"
   },
+  "duraludon": {
+    "printing": "SCR-106",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_106_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_106_R_EN_LG.png"
+  },
   "dusclops": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_036_R_EN_LG.png",
     "printing": "PRE-36",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_036_R_EN_SM.png"
+  },
+  "dusk ball": {
+    "printing": "SSP-175",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_175_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_175_R_EN_LG.png"
   },
   "dusknoir": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_037_R_EN_LG.png",
@@ -129,6 +639,66 @@
     "printing": "PRE-35",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_035_R_EN_SM.png"
   },
+  "dwebble": {
+    "printing": "DRI-11",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_011_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_011_R_EN_LG.png"
+  },
+  "eelektrik": {
+    "printing": "ASC-60",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_060_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_060_R_EN_LG.png"
+  },
+  "eevee": {
+    "printing": "SFA-50",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_050_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_050_R_EN_LG.png"
+  },
+  "eevee ex": {
+    "printing": "PRE-75",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_075_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_075_R_EN_LG.png"
+  },
+  "electabuzz": {
+    "printing": "DLR-30",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_030_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_030_R_EN_LG.png"
+  },
+  "electivire": {
+    "printing": "DLR-108",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_108_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_108_R_EN_LG.png"
+  },
+  "electrike": {
+    "printing": "MEG-49",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_049_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_049_R_EN_LG.png"
+  },
+  "elgyem": {
+    "printing": "BLK-40",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_040_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_040_R_EN_LG.png"
+  },
+  "empoleon ex": {
+    "printing": "PFL-70",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_070_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_070_R_EN_LG.png"
+  },
+  "enamorus": {
+    "printing": "TWM-93",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_093_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_093_R_EN_LG.png"
+  },
+  "energy recycler": {
+    "printing": "DRI-164",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_164_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_164_R_EN_LG.png"
+  },
+  "energy retrieval": {
+    "printing": "SVI-171",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVI/SVI_171_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVI/SVI_171_R_EN_LG.png"
+  },
   "energy search": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_072_R_EN_LG.png",
     "printing": "POR-72",
@@ -139,35 +709,400 @@
     "printing": "MEG-115",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_115_R_EN_SM.png"
   },
+  "enhanced hammer": {
+    "printing": "TWM-148",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_148_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_148_R_EN_LG.png"
+  },
+  "enriching energy": {
+    "printing": "SSP-191",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_191_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_191_R_EN_LG.png"
+  },
+  "eri": {
+    "printing": "TEF-146",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_146_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_146_R_EN_LG.png"
+  },
+  "ethan's adventure": {
+    "printing": "DRI-165",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_165_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_165_R_EN_LG.png"
+  },
+  "ethan's cyndaquil": {
+    "printing": "DRI-32",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_032_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_032_R_EN_LG.png"
+  },
+  "ethan's ho-oh ex": {
+    "printing": "DRI-39",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_039_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_039_R_EN_LG.png"
+  },
+  "ethan's pichu": {
+    "printing": "DRI-71",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_071_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_071_R_EN_LG.png"
+  },
+  "ethan's quilava": {
+    "printing": "DRI-33",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_033_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_033_R_EN_LG.png"
+  },
+  "ethan's typhlosion": {
+    "printing": "DRI-34",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_034_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_034_R_EN_LG.png"
+  },
+  "explorer's guidance": {
+    "printing": "TEF-147",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_147_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_147_R_EN_LG.png"
+  },
+  "fan rotom": {
+    "printing": "SCR-118",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_118_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_118_R_EN_LG.png"
+  },
+  "festival grounds": {
+    "printing": "TWM-149",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_149_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_149_R_EN_LG.png"
+  },
   "fezandipiti ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_LG.png",
     "printing": "ASC-142",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_SM.png"
+  },
+  "fighting energy": {
+    "printing": "MEE-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_014_R_EN_LG.png"
   },
   "fighting gong": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_116_R_EN_LG.png",
     "printing": "MEG-116",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_116_R_EN_SM.png"
   },
+  "finizen": {
+    "printing": "TWM-59",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_059_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_059_R_EN_LG.png"
+  },
+  "fire energy": {
+    "printing": "MEE-10",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_010_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_010_R_EN_LG.png"
+  },
+  "firebreather": {
+    "printing": "PFL-89",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_089_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_089_R_EN_LG.png"
+  },
+  "flaaffy": {
+    "printing": "CRI-28",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_028_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_028_R_EN_LG.png"
+  },
+  "flareon ex": {
+    "printing": "PRE-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_014_R_EN_LG.png"
+  },
+  "flutter mane": {
+    "printing": "TEF-78",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_078_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_078_R_EN_LG.png"
+  },
+  "forest of vitality": {
+    "printing": "MEG-117",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_117_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_117_R_EN_LG.png"
+  },
+  "frillish": {
+    "printing": "WHT-44",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_044_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_044_R_EN_LG.png"
+  },
+  "froakie": {
+    "printing": "TWM-56",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_056_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_056_R_EN_LG.png"
+  },
+  "frogadier": {
+    "printing": "CRI-21",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_021_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_021_R_EN_LG.png"
+  },
   "froslass": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_053_R_EN_LG.png",
     "printing": "TWM-53",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_053_R_EN_SM.png"
+  },
+  "full metal lab": {
+    "printing": "TEF-148",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_148_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_148_R_EN_LG.png"
+  },
+  "gastly": {
+    "printing": "POR-48",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_048_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_048_R_EN_LG.png"
+  },
+  "genesect": {
+    "printing": "SFA-40",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_040_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_040_R_EN_LG.png"
+  },
+  "genesect ex": {
+    "printing": "BLK-67",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png"
+  },
+  "gengar ex": {
+    "printing": "30C-90",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_090_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_090_R_EN_LG.png"
+  },
+  "gladion's final battle": {
+    "printing": "PBL-77",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_077_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_077_R_EN_LG.png"
+  },
+  "glass trumpet": {
+    "printing": "SCR-135",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_135_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_135_R_EN_LG.png"
+  },
+  "goldeen": {
+    "printing": "TWM-44",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_044_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_044_R_EN_LG.png"
+  },
+  "grand tree": {
+    "printing": "SCR-136",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_136_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_136_R_EN_LG.png"
+  },
+  "grass energy": {
+    "printing": "MEE-9",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_009_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_009_R_EN_LG.png"
+  },
+  "gravity gemstone": {
+    "printing": "SCR-137",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_137_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_137_R_EN_LG.png"
   },
   "gravity mountain": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
     "printing": "SSP-177",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_SM.png"
   },
+  "great haul net": {
+    "printing": "CRI-78",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_078_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_078_R_EN_LG.png"
+  },
+  "greninja ex": {
+    "printing": "TWM-106",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_106_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_106_R_EN_LG.png"
+  },
+  "grookey": {
+    "printing": "TWM-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_014_R_EN_LG.png"
+  },
+  "groudon": {
+    "printing": "DLR-111",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_111_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_111_R_EN_LG.png"
+  },
+  "growing grass energy": {
+    "printing": "POR-86",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_086_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_086_R_EN_LG.png"
+  },
+  "gwynn": {
+    "printing": "PBL-78",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_078_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_078_R_EN_LG.png"
+  },
+  "hand trimmer": {
+    "printing": "TEF-150",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_150_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_150_R_EN_LG.png"
+  },
+  "handheld fan": {
+    "printing": "TWM-150",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_150_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_150_R_EN_LG.png"
+  },
   "hariyama": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_073_R_EN_LG.png",
     "printing": "MEG-73",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_073_R_EN_SM.png"
   },
+  "hassel": {
+    "printing": "TWM-151",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_151_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_151_R_EN_LG.png"
+  },
+  "haunter": {
+    "printing": "PFL-55",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_055_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_055_R_EN_LG.png"
+  },
+  "heatran": {
+    "printing": "TWM-123",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_123_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_123_R_EN_LG.png"
+  },
+  "hero's cape": {
+    "printing": "TEF-152",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_152_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_152_R_EN_LG.png"
+  },
+  "hilda": {
+    "printing": "WHT-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_084_R_EN_LG.png"
+  },
+  "honedge": {
+    "printing": "POR-56",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_056_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_056_R_EN_LG.png"
+  },
+  "hoothoot": {
+    "printing": "SCR-114",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_114_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_114_R_EN_LG.png"
+  },
+  "hop's bag": {
+    "printing": "JTG-147",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_147_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_147_R_EN_LG.png"
+  },
+  "hop's choice band": {
+    "printing": "JTG-148",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_148_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_148_R_EN_LG.png"
+  },
+  "hop's cramorant": {
+    "printing": "JTG-138",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_138_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_138_R_EN_LG.png"
+  },
+  "hop's dubwool": {
+    "printing": "JTG-136",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_136_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_136_R_EN_LG.png"
+  },
+  "hop's phantump": {
+    "printing": "ASC-95",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_095_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_095_R_EN_LG.png"
+  },
+  "hop's snorlax": {
+    "printing": "JTG-117",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_117_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_117_R_EN_LG.png"
+  },
+  "hop's trevenant": {
+    "printing": "ASC-96",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_096_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_096_R_EN_LG.png"
+  },
+  "hop's wooloo": {
+    "printing": "JTG-135",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_135_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_135_R_EN_LG.png"
+  },
+  "hop's zacian ex": {
+    "printing": "JTG-111",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_111_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_111_R_EN_LG.png"
+  },
+  "hydrapple ex": {
+    "printing": "SCR-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_014_R_EN_LG.png"
+  },
+  "hydreigon ex": {
+    "printing": "SSP-119",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_119_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_119_R_EN_LG.png"
+  },
+  "ignition energy": {
+    "printing": "WHT-86",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_086_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_086_R_EN_LG.png"
+  },
+  "iono's bellibolt ex": {
+    "printing": "JTG-53",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_053_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_053_R_EN_LG.png"
+  },
+  "iono's kilowattrel": {
+    "printing": "JTG-55",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_055_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_055_R_EN_LG.png"
+  },
+  "iono's tadbulb": {
+    "printing": "JTG-52",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_052_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_052_R_EN_LG.png"
+  },
+  "iono's voltorb": {
+    "printing": "JTG-47",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_047_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_047_R_EN_LG.png"
+  },
+  "iono's wattrel": {
+    "printing": "JTG-54",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_054_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_054_R_EN_LG.png"
+  },
+  "iron crown ex": {
+    "printing": "TEF-81",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_081_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_081_R_EN_LG.png"
+  },
+  "iron leaves ex": {
+    "printing": "TEF-25",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_025_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_025_R_EN_LG.png"
+  },
+  "iron thorns ex": {
+    "printing": "TWM-77",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_077_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_077_R_EN_LG.png"
+  },
+  "ivysaur": {
+    "printing": "MEG-2",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_002_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_002_R_EN_LG.png"
+  },
+  "jamming tower": {
+    "printing": "TWM-153",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png"
+  },
   "janine's secret art": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_112_R_EN_LG.png",
     "printing": "PRE-112",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_112_R_EN_SM.png"
+  },
+  "jellicent ex": {
+    "printing": "WHT-45",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_045_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_045_R_EN_LG.png"
+  },
+  "jirachi ex": {
+    "printing": "30C-102",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_102_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_102_R_EN_LG.png"
   },
   "judge": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_076_R_EN_LG.png",
@@ -179,40 +1114,205 @@
     "printing": "PFL-91",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_091_R_EN_SM.png"
   },
+  "kadabra": {
+    "printing": "MEG-55",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_055_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_055_R_EN_LG.png"
+  },
+  "kakuna": {
+    "printing": "CRI-2",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_002_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_002_R_EN_LG.png"
+  },
+  "kieran": {
+    "printing": "TWM-154",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_154_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_154_R_EN_LG.png"
+  },
+  "koraidon ex": {
+    "printing": "ASC-121",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_121_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_121_R_EN_LG.png"
+  },
+  "kyogre": {
+    "printing": "MEG-34",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_034_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_034_R_EN_LG.png"
+  },
+  "kyurem": {
+    "printing": "SFA-47",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_047_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_047_R_EN_LG.png"
+  },
+  "lampent": {
+    "printing": "PBL-37",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_037_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_037_R_EN_LG.png"
+  },
+  "lana's aid": {
+    "printing": "TWM-155",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_155_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_155_R_EN_LG.png"
+  },
+  "lapras ex": {
+    "printing": "SCR-32",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_032_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_032_R_EN_LG.png"
+  },
+  "larry's skill": {
+    "printing": "PRE-115",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_115_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_115_R_EN_LG.png"
+  },
   "latias ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_076_R_EN_LG.png",
     "printing": "SSP-76",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_076_R_EN_SM.png"
+  },
+  "leafeon ex": {
+    "printing": "PRE-6",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_006_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_006_R_EN_LG.png"
+  },
+  "legacy energy": {
+    "printing": "TWM-167",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_167_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_167_R_EN_LG.png"
+  },
+  "legendary pyroduct": {
+    "printing": "DLR-94",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_094_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_094_R_EN_LG.png"
+  },
+  "levincia": {
+    "printing": "JTG-150",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_150_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_150_R_EN_LG.png"
+  },
+  "lightning energy": {
+    "printing": "MEE-12",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_LG.png"
   },
   "lillie's clefairy ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_056_R_EN_LG.png",
     "printing": "JTG-56",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_056_R_EN_SM.png"
   },
+  "lillie's cutiefly": {
+    "printing": "JTG-66",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_066_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_066_R_EN_LG.png"
+  },
   "lillie's determination": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
     "printing": "MEG-119",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_SM.png"
+  },
+  "lillie's pearl": {
+    "printing": "JTG-151",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_151_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_151_R_EN_LG.png"
+  },
+  "lillie's ribombee": {
+    "printing": "JTG-67",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_067_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_067_R_EN_LG.png"
   },
   "lisia's appeal": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_179_R_EN_LG.png",
     "printing": "SSP-179",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_179_R_EN_SM.png"
   },
+  "litwick": {
+    "printing": "PBL-36",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_036_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_036_R_EN_LG.png"
+  },
+  "lively stadium": {
+    "printing": "SSP-180",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_180_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_180_R_EN_LG.png"
+  },
+  "lucario": {
+    "printing": "30C-83",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_083_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_083_R_EN_LG.png"
+  },
+  "lucian": {
+    "printing": "TWM-157",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_157_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_157_R_EN_LG.png"
+  },
   "lucky helmet": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_158_R_EN_LG.png",
     "printing": "TWM-158",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_158_R_EN_SM.png"
+  },
+  "lumiose city": {
+    "printing": "POR-77",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_077_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_077_R_EN_LG.png"
   },
   "lunatone": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_074_R_EN_LG.png",
     "printing": "MEG-74",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_074_R_EN_SM.png"
   },
+  "magearna": {
+    "printing": "JTG-107",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_107_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_107_R_EN_LG.png"
+  },
+  "magmar": {
+    "printing": "DLR-20",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_020_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_020_R_EN_LG.png"
+  },
+  "magmortar": {
+    "printing": "DLR-107",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_107_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_107_R_EN_LG.png"
+  },
+  "magnetic metal energy": {
+    "printing": "CRI-85",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_085_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_085_R_EN_LG.png"
+  },
   "makuhita": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_072_R_EN_LG.png",
     "printing": "MEG-72",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_072_R_EN_SM.png"
+  },
+  "mamoswine": {
+    "printing": "PFL-25",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_025_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_025_R_EN_LG.png"
+  },
+  "mamoswine ex": {
+    "printing": "JTG-79",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_079_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_079_R_EN_LG.png"
+  },
+  "manectric": {
+    "printing": "PBL-24",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_024_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_024_R_EN_LG.png"
+  },
+  "mankey": {
+    "printing": "PBL-42",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_042_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_042_R_EN_LG.png"
+  },
+  "mareep": {
+    "printing": "CRI-27",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_027_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_027_R_EN_LG.png"
+  },
+  "marill": {
+    "printing": "ASC-83",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_083_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_083_R_EN_LG.png"
   },
   "marnie's grimmsnarl ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_136_R_EN_LG.png",
@@ -229,6 +1329,21 @@
     "printing": "DRI-135",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_135_R_EN_SM.png"
   },
+  "max rod": {
+    "printing": "PRE-116",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_116_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_116_R_EN_LG.png"
+  },
+  "maximum belt": {
+    "printing": "TEF-154",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_154_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_154_R_EN_LG.png"
+  },
+  "mega abomasnow ex": {
+    "printing": "MEG-36",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_036_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_036_R_EN_LG.png"
+  },
   "mega absol ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_086_R_EN_LG.png",
     "printing": "MEG-86",
@@ -239,30 +1354,220 @@
     "printing": "ASC-172",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_172_R_EN_SM.png"
   },
+  "mega camerupt ex": {
+    "printing": "MEG-156",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_156_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_156_R_EN_LG.png"
+  },
+  "mega chandelure ex": {
+    "printing": "PBL-38",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_038_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_038_R_EN_LG.png"
+  },
+  "mega charizard x ex": {
+    "printing": "PFL-13",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_013_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_013_R_EN_LG.png"
+  },
+  "mega charizard y ex": {
+    "printing": "ASC-22",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_022_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_022_R_EN_LG.png"
+  },
+  "mega darkrai ex": {
+    "printing": "PBL-48",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_048_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_048_R_EN_LG.png"
+  },
+  "mega dragalge ex": {
+    "printing": "CRI-104",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_104_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_104_R_EN_LG.png"
+  },
+  "mega dragonite ex": {
+    "printing": "ASC-152",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_152_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_152_R_EN_LG.png"
+  },
+  "mega eelektross ex": {
+    "printing": "ASC-61",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_061_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_061_R_EN_LG.png"
+  },
+  "mega excadrill ex": {
+    "printing": "PBL-65",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png"
+  },
+  "mega froslass ex": {
+    "printing": "ASC-47",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_047_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_047_R_EN_LG.png"
+  },
+  "mega gengar ex": {
+    "printing": "PFL-56",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_056_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_056_R_EN_LG.png"
+  },
+  "mega greninja ex": {
+    "printing": "CRI-22",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_022_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_022_R_EN_LG.png"
+  },
+  "mega kangaskhan ex": {
+    "printing": "MEG-104",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_104_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_104_R_EN_LG.png"
+  },
+  "mega lopunny ex": {
+    "printing": "PFL-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_084_R_EN_LG.png"
+  },
   "mega lucario ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_077_R_EN_LG.png",
     "printing": "MEG-77",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_077_R_EN_SM.png"
+  },
+  "mega manectric ex": {
+    "printing": "MEG-50",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_050_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_050_R_EN_LG.png"
+  },
+  "mega meganium ex": {
+    "printing": "ASC-10",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_010_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_010_R_EN_LG.png"
+  },
+  "mega rayquaza ex": {
+    "printing": "DLR-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_084_R_EN_LG.png"
+  },
+  "mega sharpedo ex": {
+    "printing": "PFL-61",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_061_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_061_R_EN_LG.png"
+  },
+  "mega signal": {
+    "printing": "MEG-121",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_121_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_121_R_EN_LG.png"
+  },
+  "mega skarmory ex": {
+    "printing": "POR-55",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png"
+  },
+  "mega starmie ex": {
+    "printing": "POR-21",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_021_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_021_R_EN_LG.png"
+  },
+  "mega venusaur ex": {
+    "printing": "MEG-3",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_003_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_003_R_EN_LG.png"
+  },
+  "mega zygarde ex": {
+    "printing": "POR-47",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_047_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_047_R_EN_LG.png"
+  },
+  "meganium": {
+    "printing": "MEG-10",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_010_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_010_R_EN_LG.png"
   },
   "meowth ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_062_R_EN_LG.png",
     "printing": "POR-62",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_062_R_EN_SM.png"
   },
+  "metagross": {
+    "printing": "CRI-61",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png"
+  },
+  "metal energy": {
+    "printing": "MEE-16",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_LG.png"
+  },
+  "metang": {
+    "printing": "TEF-114",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png"
+  },
+  "mew ex": {
+    "printing": "30C-66",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_066_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_066_R_EN_LG.png"
+  },
+  "minccino": {
+    "printing": "CRI-72",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_072_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_072_R_EN_LG.png"
+  },
+  "miracle headset": {
+    "printing": "SSP-183",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_183_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_183_R_EN_LG.png"
+  },
+  "mist energy": {
+    "printing": "TEF-161",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_161_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_161_R_EN_LG.png"
+  },
+  "moltres": {
+    "printing": "PFL-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_014_R_EN_LG.png"
+  },
+  "morty's conviction": {
+    "printing": "TEF-155",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_155_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_155_R_EN_LG.png"
+  },
   "munkidori": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_095_R_EN_LG.png",
     "printing": "TWM-95",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_095_R_EN_SM.png"
+  },
+  "mystery garden": {
+    "printing": "MEG-122",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_122_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_122_R_EN_LG.png"
   },
   "n's castle": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_152_R_EN_LG.png",
     "printing": "JTG-152",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_152_R_EN_SM.png"
   },
+  "n's darmanitan": {
+    "printing": "ASC-33",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_033_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_033_R_EN_LG.png"
+  },
+  "n's darumaka": {
+    "printing": "ASC-32",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_032_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_032_R_EN_LG.png"
+  },
+  "n's plan": {
+    "printing": "BLK-83",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_083_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_083_R_EN_LG.png"
+  },
   "n's pp up": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_153_R_EN_LG.png",
     "printing": "JTG-153",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_153_R_EN_SM.png"
+  },
+  "n's purrloin": {
+    "printing": "JTG-96",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_096_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_096_R_EN_LG.png"
   },
   "n's reshiram": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_116_R_EN_LG.png",
@@ -284,25 +1589,135 @@
     "printing": "JTG-97",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_097_R_EN_SM.png"
   },
+  "naveen": {
+    "printing": "POR-79",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_079_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_079_R_EN_LG.png"
+  },
+  "neo upper energy": {
+    "printing": "TEF-162",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_162_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_162_R_EN_LG.png"
+  },
   "night stretcher": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_196_R_EN_LG.png",
     "printing": "ASC-196",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_196_R_EN_SM.png"
+  },
+  "nighttime mine": {
+    "printing": "ASC-197",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_197_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_197_R_EN_LG.png"
+  },
+  "noctowl": {
+    "printing": "SCR-115",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_115_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_115_R_EN_LG.png"
+  },
+  "numel": {
+    "printing": "ASC-223",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_223_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_223_R_EN_LG.png"
+  },
+  "nuzleaf": {
+    "printing": "MEG-14",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_014_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_014_R_EN_LG.png"
+  },
+  "okidogi": {
+    "printing": "TWM-111",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_111_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_111_R_EN_LG.png"
+  },
+  "okidogi ex": {
+    "printing": "SFA-36",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_036_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_036_R_EN_LG.png"
+  },
+  "oricorio ex": {
+    "printing": "PFL-18",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_018_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_018_R_EN_LG.png"
+  },
+  "palafin": {
+    "printing": "TWM-60",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_060_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_060_R_EN_LG.png"
+  },
+  "palafin ex": {
+    "printing": "TWM-61",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_061_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_061_R_EN_LG.png"
+  },
+  "passimian": {
+    "printing": "SSP-111",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_111_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_111_R_EN_LG.png"
+  },
+  "patrat": {
+    "printing": "CRI-70",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_070_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_070_R_EN_LG.png"
+  },
+  "pecharunt": {
+    "printing": "SVP-149",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVP/SVP_149_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVP/SVP_149_R_EN_LG.png"
   },
   "pecharunt ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_039_R_EN_LG.png",
     "printing": "SFA-39",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_039_R_EN_SM.png"
   },
-  "pok\u00e9 pad": {
+  "perilous jungle": {
+    "printing": "TEF-156",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_156_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_156_R_EN_LG.png"
+  },
+  "philippe": {
+    "printing": "CRI-79",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_079_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_079_R_EN_LG.png"
+  },
+  "piloswine": {
+    "printing": "JTG-78",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_078_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_078_R_EN_LG.png"
+  },
+  "piplup": {
+    "printing": "PFL-27",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_027_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_027_R_EN_LG.png"
+  },
+  "poké pad": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_081_R_EN_LG.png",
     "printing": "POR-81",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_081_R_EN_SM.png"
   },
-  "pok\u00e9gear 3.0": {
+  "pokégear 3.0": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVI/SVI_186_R_EN_LG.png",
     "printing": "SVI-186",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVI/SVI_186_R_EN_SM.png"
+  },
+  "pokémon catcher": {
+    "printing": "POR-82",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_082_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_082_R_EN_LG.png"
+  },
+  "poltchageist": {
+    "printing": "TWM-20",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_020_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_020_R_EN_LG.png"
+  },
+  "postwick": {
+    "printing": "JTG-154",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_154_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_154_R_EN_LG.png"
+  },
+  "powerglass": {
+    "printing": "SFA-63",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_063_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_063_R_EN_LG.png"
   },
   "precious trolley": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
@@ -314,10 +1729,105 @@
     "printing": "MEG-124",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_124_R_EN_SM.png"
   },
+  "prime catcher": {
+    "printing": "TEF-157",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_157_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_157_R_EN_LG.png"
+  },
+  "primeape": {
+    "printing": "PBL-43",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_043_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_043_R_EN_LG.png"
+  },
+  "prinplup": {
+    "printing": "PFL-28",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_028_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_028_R_EN_LG.png"
+  },
+  "prism energy": {
+    "printing": "ASC-216",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_216_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_216_R_EN_LG.png"
+  },
+  "prism tower": {
+    "printing": "CRI-80",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_080_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_080_R_EN_LG.png"
+  },
+  "psychic energy": {
+    "printing": "MEE-13",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_013_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_013_R_EN_LG.png"
+  },
+  "psyduck": {
+    "printing": "ASC-39",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_039_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_039_R_EN_LG.png"
+  },
+  "punk helmet": {
+    "printing": "PFL-92",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_092_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_092_R_EN_LG.png"
+  },
+  "raboot": {
+    "printing": "MEG-27",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_027_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_027_R_EN_LG.png"
+  },
+  "rabsca": {
+    "printing": "TEF-24",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_024_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_024_R_EN_LG.png"
+  },
+  "raging bolt": {
+    "printing": "SCR-111",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_111_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_111_R_EN_LG.png"
+  },
+  "raging bolt ex": {
+    "printing": "TEF-123",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_123_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_123_R_EN_LG.png"
+  },
   "rare candy": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_125_R_EN_LG.png",
     "printing": "MEG-125",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_125_R_EN_SM.png"
+  },
+  "redeemable ticket": {
+    "printing": "JTG-156",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_156_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_156_R_EN_LG.png"
+  },
+  "regice ex": {
+    "printing": "ASC-48",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_048_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_048_R_EN_LG.png"
+  },
+  "regigigas": {
+    "printing": "PRE-86",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_086_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_086_R_EN_LG.png"
+  },
+  "relicanth": {
+    "printing": "TEF-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_084_R_EN_LG.png"
+  },
+  "rellor": {
+    "printing": "TEF-23",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_023_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_023_R_EN_LG.png"
+  },
+  "repel": {
+    "printing": "MEG-126",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_126_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_126_R_EN_LG.png"
+  },
+  "rescue board": {
+    "printing": "TEF-159",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_159_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_159_R_EN_LG.png"
   },
   "riolu": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_076_R_EN_LG.png",
@@ -329,45 +1839,270 @@
     "printing": "MEG-127",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_127_R_EN_SM.png"
   },
+  "rocky fighting energy": {
+    "printing": "POR-87",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_087_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_087_R_EN_LG.png"
+  },
   "rosa's encouragement": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_084_R_EN_LG.png",
     "printing": "POR-84",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_084_R_EN_SM.png"
+  },
+  "roto-stick": {
+    "printing": "PRE-127",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_127_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_127_R_EN_LG.png"
+  },
+  "rowlet": {
+    "printing": "SFA-3",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_003_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_003_R_EN_LG.png"
+  },
+  "roxie's performance": {
+    "printing": "CRI-112",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_112_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_112_R_EN_LG.png"
+  },
+  "ruffian": {
+    "printing": "JTG-157",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_157_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_157_R_EN_LG.png"
+  },
+  "sacred ash": {
+    "printing": "DRI-168",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_168_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_168_R_EN_LG.png"
+  },
+  "salvatore": {
+    "printing": "TEF-160",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_160_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_160_R_EN_LG.png"
+  },
+  "scatterbug": {
+    "printing": "POR-7",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_007_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_007_R_EN_LG.png"
+  },
+  "scoop up cyclone": {
+    "printing": "TWM-162",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_162_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_162_R_EN_LG.png"
+  },
+  "scorbunny": {
+    "printing": "MEG-26",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_026_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_026_R_EN_LG.png"
+  },
+  "seaking": {
+    "printing": "PRE-21",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_021_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_021_R_EN_LG.png"
   },
   "secret box": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_163_R_EN_LG.png",
     "printing": "TWM-163",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_163_R_EN_SM.png"
   },
+  "seedot": {
+    "printing": "TEF-3",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_003_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_003_R_EN_LG.png"
+  },
+  "seel": {
+    "printing": "POR-18",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_018_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_018_R_EN_LG.png"
+  },
+  "shadowy darkness energy": {
+    "printing": "PBL-83",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_083_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_083_R_EN_LG.png"
+  },
   "shaymin": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
     "printing": "DRI-10",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_SM.png"
+  },
+  "shiftry": {
+    "printing": "TEF-5",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_005_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_005_R_EN_LG.png"
+  },
+  "shuppet": {
+    "printing": "PBL-33",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_033_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_033_R_EN_LG.png"
+  },
+  "sinistcha": {
+    "printing": "TWM-22",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_022_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_022_R_EN_LG.png"
+  },
+  "sinistcha ex": {
+    "printing": "TWM-23",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_023_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_023_R_EN_LG.png"
+  },
+  "skrelp": {
+    "printing": "CRI-58",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_058_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_058_R_EN_LG.png"
+  },
+  "slaking ex": {
+    "printing": "SSP-147",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_147_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_147_R_EN_LG.png"
+  },
+  "slakoth": {
+    "printing": "SSP-145",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_145_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_145_R_EN_LG.png"
+  },
+  "slowking": {
+    "printing": "SCR-58",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_058_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_058_R_EN_LG.png"
+  },
+  "slowpoke": {
+    "printing": "SCR-57",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_057_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_057_R_EN_LG.png"
+  },
+  "smoliv": {
+    "printing": "DRI-21",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_021_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_021_R_EN_LG.png"
+  },
+  "smoochum": {
+    "printing": "SSP-75",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_075_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_075_R_EN_LG.png"
   },
   "snorunt": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_046_R_EN_LG.png",
     "printing": "ASC-46",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_046_R_EN_SM.png"
   },
+  "snover": {
+    "printing": "MEG-35",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_035_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_035_R_EN_LG.png"
+  },
   "solrock": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_075_R_EN_LG.png",
     "printing": "MEG-75",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_075_R_EN_SM.png"
+  },
+  "sparkling crystal": {
+    "printing": "SCR-142",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_142_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_142_R_EN_LG.png"
   },
   "special red card": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
     "printing": "CRI-82",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_SM.png"
   },
+  "spewpa": {
+    "printing": "POR-8",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_008_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_008_R_EN_LG.png"
+  },
   "spikemuth gym": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_169_R_EN_LG.png",
     "printing": "DRI-169",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_169_R_EN_SM.png"
   },
+  "spiky energy": {
+    "printing": "JTG-159",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_159_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_159_R_EN_LG.png"
+  },
+  "spiritomb": {
+    "printing": "PBL-35",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_035_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_035_R_EN_LG.png"
+  },
+  "staryu": {
+    "printing": "POR-20",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_020_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_020_R_EN_LG.png"
+  },
+  "strange timepiece": {
+    "printing": "MEG-128",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_128_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_128_R_EN_LG.png"
+  },
+  "stunfisk": {
+    "printing": "ASC-62",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_062_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_062_R_EN_LG.png"
+  },
+  "surfer": {
+    "printing": "SSP-187",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_187_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_187_R_EN_LG.png"
+  },
+  "surfing beach": {
+    "printing": "MEG-129",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_129_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_129_R_EN_LG.png"
+  },
+  "swinub": {
+    "printing": "JTG-77",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_077_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_077_R_EN_LG.png"
+  },
   "switch": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_130_R_EN_LG.png",
     "printing": "MEG-130",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_130_R_EN_SM.png"
+  },
+  "sylveon ex": {
+    "printing": "SSP-86",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_086_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_086_R_EN_LG.png"
+  },
+  "talonflame ex": {
+    "printing": "DLR-88",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_088_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_088_R_EN_LG.png"
+  },
+  "tapu bulu": {
+    "printing": "SFA-6",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_006_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_006_R_EN_LG.png"
+  },
+  "tapu koko": {
+    "printing": "ASC-67",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_067_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_067_R_EN_LG.png"
+  },
+  "tapu koko ex": {
+    "printing": "JTG-51",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_051_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_051_R_EN_LG.png"
+  },
+  "tarragon": {
+    "printing": "POR-85",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_085_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_085_R_EN_LG.png"
+  },
+  "tasty rice ball": {
+    "printing": "DLR-101",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_101_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_101_R_EN_LG.png"
+  },
+  "tatsugiri": {
+    "printing": "TWM-131",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_131_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_131_R_EN_LG.png"
+  },
+  "teal mask ogerpon ex": {
+    "printing": "TWM-25",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_025_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_025_R_EN_LG.png"
   },
   "team rocket's archer": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_170_R_EN_LG.png",
@@ -384,6 +2119,11 @@
     "printing": "DRI-51",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_051_R_EN_SM.png"
   },
+  "team rocket's chingling": {
+    "printing": "DRI-85",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_085_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_085_R_EN_LG.png"
+  },
   "team rocket's energy": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_182_R_EN_LG.png",
     "printing": "DRI-182",
@@ -399,6 +2139,11 @@
     "printing": "DRI-174",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_174_R_EN_SM.png"
   },
+  "team rocket's honchkrow": {
+    "printing": "ASC-127",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_127_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_127_R_EN_LG.png"
+  },
   "team rocket's mewtwo ex": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_081_R_EN_LG.png",
     "printing": "DRI-81",
@@ -409,10 +2154,25 @@
     "printing": "DRI-87",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_087_R_EN_SM.png"
   },
+  "team rocket's murkrow": {
+    "printing": "DRI-127",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_127_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_127_R_EN_LG.png"
+  },
   "team rocket's petrel": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_176_R_EN_LG.png",
     "printing": "DRI-176",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_176_R_EN_SM.png"
+  },
+  "team rocket's porygon": {
+    "printing": "DRI-153",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_153_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_153_R_EN_LG.png"
+  },
+  "team rocket's porygon2": {
+    "printing": "DRI-154",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_154_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_154_R_EN_LG.png"
   },
   "team rocket's proton": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_177_R_EN_LG.png",
@@ -439,6 +2199,61 @@
     "printing": "DRI-180",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN_SM.png"
   },
+  "team rocket's wobbuffet": {
+    "printing": "DRI-82",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_082_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_082_R_EN_LG.png"
+  },
+  "telepathic psychic energy": {
+    "printing": "POR-88",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_088_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_088_R_EN_LG.png"
+  },
+  "tera orb": {
+    "printing": "SSP-189",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_189_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_189_R_EN_LG.png"
+  },
+  "thwackey": {
+    "printing": "TWM-15",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_015_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_015_R_EN_LG.png"
+  },
+  "tool scrapper": {
+    "printing": "ASC-212",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_LG.png"
+  },
+  "torchic": {
+    "printing": "DRI-40",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_040_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_040_R_EN_LG.png"
+  },
+  "toxel": {
+    "printing": "PFL-67",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_067_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_067_R_EN_LG.png"
+  },
+  "toxtricity": {
+    "printing": "PFL-68",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_068_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_068_R_EN_LG.png"
+  },
+  "transformation tome": {
+    "printing": "CRI-83",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_083_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_083_R_EN_LG.png"
+  },
+  "tyme": {
+    "printing": "SSP-190",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_190_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_190_R_EN_LG.png"
+  },
+  "tynamo": {
+    "printing": "ASC-59",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_059_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_059_R_EN_LG.png"
+  },
   "ultra ball": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_131_R_EN_LG.png",
     "printing": "MEG-131",
@@ -449,14 +2264,94 @@
     "printing": "TWM-165",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_165_R_EN_SM.png"
   },
+  "victini": {
+    "printing": "SSP-21",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_021_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_021_R_EN_LG.png"
+  },
+  "vigoroth": {
+    "printing": "SSP-146",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_146_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_146_R_EN_LG.png"
+  },
+  "vivillon": {
+    "printing": "POR-9",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_009_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_009_R_EN_LG.png"
+  },
+  "volcanion ex": {
+    "printing": "JTG-31",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_031_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_031_R_EN_LG.png"
+  },
+  "voltaic lightning energy": {
+    "printing": "PBL-84",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_084_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_084_R_EN_LG.png"
+  },
+  "wally's compassion": {
+    "printing": "MEG-132",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_LG.png"
+  },
+  "water energy": {
+    "printing": "MEE-11",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_LG.png"
+  },
+  "weedle": {
+    "printing": "CRI-1",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_001_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_001_R_EN_LG.png"
+  },
+  "wellspring mask ogerpon ex": {
+    "printing": "TWM-64",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_064_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_064_R_EN_LG.png"
+  },
+  "wondrous patch": {
+    "printing": "PFL-94",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_094_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_094_R_EN_LG.png"
+  },
+  "wooloo": {
+    "printing": "SCR-124",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_124_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_124_R_EN_LG.png"
+  },
   "xerosic's machinations": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_064_R_EN_LG.png",
     "printing": "SFA-64",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_064_R_EN_SM.png"
   },
+  "yanma": {
+    "printing": "DRI-2",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_002_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_002_R_EN_LG.png"
+  },
+  "yanmega ex": {
+    "printing": "DRI-3",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_003_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_003_R_EN_LG.png"
+  },
   "yveltal": {
     "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_088_R_EN_LG.png",
     "printing": "MEG-88",
     "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_088_R_EN_SM.png"
+  },
+  "zekrom": {
+    "printing": "30C-56",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_056_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_056_R_EN_LG.png"
+  },
+  "zeraora": {
+    "printing": "DRI-78",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_078_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_078_R_EN_LG.png"
+  },
+  "zweilous": {
+    "printing": "SSP-118",
+    "sm": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_118_R_EN_SM.png",
+    "lg": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_118_R_EN_LG.png"
   }
 }

@@ -943,12 +943,18 @@
      ===================================================================== */
   var RP = {
     data: null, steps: [], vis: [], vi: 0, playing: false, timer: null, speed: 800,
-    skip: true, hands: true, drawer: true, art: {}, lastIdx: -1,
+    skip: true, hands: true, drawer: true, art: {}, artFold: {}, lastIdx: -1,
     seatDeck: ['A', 'B'], names: ['', ''], gi: null, source: ''
   };
 
   function normName(s) { return String(s == null ? '' : s).replace(/[’'`]/g, "'").trim().toLowerCase(); }
-  function artOf(name) { return RP.art[normName(name)] || null; }
+  function foldName(s) { return normName(s).normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function artOf(name) {
+    var k = normName(name);
+    if (RP.art[k]) return RP.art[k];
+    var f = foldName(name);
+    return RP.artFold[f] || null;
+  }
   function glyphOf(seat) { return DECK_GLYPH[RP.seatDeck[seat]] || ''; }
 
   function pip(letter, cls) {
@@ -1627,8 +1633,10 @@
     $('demo-load').disabled = true;
     $('demo-sel').innerHTML = '<option value="">loading demo replays…</option>';
 
-    fetch('/replays/card-art.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (art) {
+    fetch('/replays/card-art.json?v=2').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (art) {
       RP.art = art || {};
+      RP.artFold = {};
+      Object.keys(RP.art).forEach(function (k) { RP.artFold[foldName(k)] = RP.art[k]; });
       if (RP.steps.length) { RP.lastIdx = -1; render(); }
     });
 
