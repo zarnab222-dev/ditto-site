@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ditto 6 matchup lab</title>
+<meta name="description" content="paste two decklists and watch ditto 6 play them against itself.">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ditto.zarnab.dev/lab">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ditto">
+<meta property="og:url" content="https://ditto.zarnab.dev/lab">
+<meta property="og:title" content="Ditto 6 matchup lab">
+<meta property="og:description" content="any two decks, played by ditto 6, seat-swapped.">
+<meta property="og:image" content="https://ditto.zarnab.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/allo-friendly.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/replays.css?v=2">
+<link rel="stylesheet" href="/assets/lab.css?v=2">
+</head>
+<body class="rp lab">
+
+<header class="rp-top lb-top">
+  <div class="rp-top-row">
+    <a class="rp-back" href="/">← ditto</a>
+    <h1 class="rp-h1">matchup lab</h1>
+    <div class="lb-eng-wrap">
+      <span class="lb-pill" id="eng-pill" data-state="checking" role="status" aria-live="polite">
+        <i class="lb-pill-dot" id="eng-dot" aria-hidden="true"></i><span id="eng-text">checking engine…</span>
+      </span>
+      <details class="lb-eng" id="eng-pop">
+        <summary>engine endpoint</summary>
+        <form class="lb-eng-form" id="eng-form" autocomplete="off">
+          <label for="eng-url">api base url</label>
+          <input type="text" id="eng-url" placeholder="/api/lab or http://127.0.0.1:8771" spellcheck="false" inputmode="url" autocapitalize="off">
+          <div class="lb-eng-btns">
+            <button type="submit" id="eng-save" class="lb-btn lb-btn-ink">save &amp; connect</button>
+            <button type="button" id="eng-retry" class="lb-btn">retry</button>
+            <button type="button" id="eng-reset" class="lb-btn">reset</button>
+          </div>
+          <p class="lb-eng-note" id="eng-note"></p>
+        </form>
+      </details>
+      <button type="button" id="eng-lock" class="lb-btn lb-btn-quiet lb-lock" title="forget the friend passphrase saved in this browser" hidden>lock</button>
+    </div>
+    <div class="rp-toggles" role="group" aria-label="view options">
+      <button type="button" class="tg tg-theme" id="tg-theme" aria-label="theme: system" title="theme">◐</button>
+    </div>
+  </div>
+  <p class="rp-sim"><span class="tag-sim">simulation</span> <span id="model-line">Ditto 6 · both seats are the same checkpoint · pure from-scratch self-play</span></p>
+</header>
+
+<form class="lb-auth" id="auth-bar" autocomplete="off" hidden>
+  <p class="lb-auth-msg"><b><span aria-hidden="true">⊘</span> locked.</b> this engine is friends-only: enter the passphrase you were given to validate decks and run matchups. demo replays work without it.</p>
+  <div class="lb-auth-row">
+    <label class="sr" for="auth-pass">friend passphrase</label>
+    <input type="password" id="auth-pass" class="lb-auth-in" placeholder="friend passphrase" maxlength="256" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="auth-err">
+    <button type="submit" id="auth-unlock" class="lb-btn lb-btn-ink">unlock</button>
+  </div>
+  <p class="lb-auth-err" id="auth-err" role="alert" aria-live="assertive"></p>
+</form>
+
+<main class="lb-main">
+
+  <!-- 1 · decks -->
+  <section class="lb-sec" aria-labelledby="h-decks">
+    <div class="fig-head">
+      <h2 id="h-decks"><span class="fn">1</span>decks</h2>
+      <span class="fig-meta">paste a ptcgl export · 60 cards · checked live</span>
+    </div>
+
+    <div class="lb-demo" id="demo-bar" hidden>
+      <p class="lb-demo-msg" id="demo-msg"><b>○ engine offline.</b> decklists still get a syntax and 60-card check here; to preview the rest, load a saved replay.</p>
+      <div class="lb-demo-row">
+        <label class="lb-field"><span class="sr">demo replay</span>
+          <select id="demo-sel" class="lb-select" aria-label="demo replay"></select>
+        </label>
+        <button type="button" id="demo-load" class="lb-btn lb-btn-ink">load demo replay</button>
+      </div>
+    </div>
+
+    <div class="lb-comp" id="comp">
+      <div class="lb-deck lb-deck-a" id="deck-a" data-deck="A">
+        <div class="lb-deck-head">
+          <span class="lb-dk dA"><span aria-hidden="true">●</span> deck A</span>
+          <label class="lb-field lb-name"><span class="sr">deck A name</span>
+            <input type="text" id="name-a" placeholder="deck A name" maxlength="48" spellcheck="false">
+          </label>
+          <label class="lb-field"><span class="sr">deck A preset</span>
+            <select id="preset-a" class="lb-select" aria-label="deck A preset"></select>
+          </label>
+          <button type="button" id="clear-a" class="lb-btn lb-btn-quiet" aria-label="clear deck A">clear</button>
+        </div>
+        <textarea id="text-a" class="lb-text" rows="16" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="tray-a"
+          placeholder="Pokémon: 22&#10;4 Dreepy TWM 128&#10;4 Drakloak TWM 129&#10;3 Dragapult ex TWM 130&#10;…&#10;&#10;Trainer: 30&#10;…&#10;&#10;Energy: 8&#10;…"></textarea>
+        <div class="lb-tray" id="tray-a" aria-live="polite">
+          <div class="lb-tray-top">
+            <span class="lb-count" id="count-a" data-state="empty">0 / 60</span>
+            <span class="lb-split" id="split-a"></span>
+            <span class="lb-src" id="src-a"></span>
+          </div>
+          <ul class="lb-issues" id="issues-a"></ul>
+        </div>
+      </div>
+
+      <div class="lb-swap-col">
+        <button type="button" id="swap" class="lb-btn lb-swap" title="swap deck A and deck B" aria-label="swap decks"><span aria-hidden="true">⇄</span> swap</button>
+      </div>
+
+      <div class="lb-deck lb-deck-b" id="deck-b" data-deck="B">
+        <div class="lb-deck-head">
+          <span class="lb-dk dB"><span aria-hidden="true">■</span> deck B</span>
+          <label class="lb-field lb-name"><span class="sr">deck B name</span>
+            <input type="text" id="name-b" placeholder="deck B name" maxlength="48" spellcheck="false">
+          </label>
+          <label class="lb-field"><span class="sr">deck B preset</span>
+            <select id="preset-b" class="lb-select" aria-label="deck B preset"></select>
+          </label>
+          <button type="button" id="clear-b" class="lb-btn lb-btn-quiet" aria-label="clear deck B">clear</button>
+        </div>
+        <textarea id="text-b" class="lb-text" rows="16" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="tray-b"
+          placeholder="paste deck B here"></textarea>
+        <div class="lb-tray" id="tray-b" aria-live="polite">
+          <div class="lb-tray-top">
+            <span class="lb-count" id="count-b" data-state="empty">0 / 60</span>
+            <span class="lb-split" id="split-b"></span>
+            <span class="lb-src" id="src-b"></span>
+          </div>
+          <ul class="lb-issues" id="issues-b"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · run -->
+  <section class="lb-sec" aria-labelledby="h-run">
+    <div class="fig-head">
+      <h2 id="h-run"><span class="fn">2</span>run</h2>
+      <span class="fig-meta">spreads are seat-swapped pairs: each deck plays first in half the games</span>
+    </div>
+    <form class="lb-run" id="run-form" autocomplete="off">
+      <div class="lb-ctl">
+        <span class="lb-ctl-k" id="act-k">action</span>
+        <div class="lb-seg" role="group" aria-labelledby="act-k">
+          <button type="button" id="act-1" data-act="1" aria-pressed="true">play 1 game</button>
+          <button type="button" id="act-spread" data-act="spread" aria-pressed="false">paired spread</button>
+        </div>
+      </div>
+      <label class="lb-ctl" id="ngames-wrap" hidden>
+        <span class="lb-ctl-k">games</span>
+        <select id="ngames" class="lb-select">
+          <option value="4">4 games · 2 pairs</option>
+          <option value="8" selected>8 games · 4 pairs</option>
+          <option value="16">16 games · 8 pairs</option>
+        </select>
+      </label>
+      <label class="lb-ctl">
+        <span class="lb-ctl-k">policy</span>
+        <select id="mode" class="lb-select">
+          <option value="greedy" selected>greedy</option>
+          <option value="pimc" disabled>pimc search · unavailable</option>
+        </select>
+      </label>
+      <label class="lb-ctl">
+        <span class="lb-ctl-k">seed</span>
+        <input type="number" id="seed" class="lb-seed" placeholder="random" min="0" max="2147483647" step="1" inputmode="numeric">
+      </label>
+      <div class="lb-cta">
+        <button type="submit" id="run" class="lb-btn lb-btn-ink lb-run-btn" disabled>run matchup</button>
+        <button type="button" id="run-cancel" class="lb-btn" hidden>stop waiting</button>
+      </div>
+      <p class="lb-run-status" id="run-status" aria-live="polite"><span id="run-timer" class="num"></span><span id="run-msg"></span><span id="run-why"></span></p>
+    </form>
+  </section>
+
+  <!-- 3 · results -->
+  <section class="lb-sec" id="out" aria-labelledby="h-out">
+    <div class="fig-head">
+      <h2 id="h-out"><span class="fn">3</span>result</h2>
+      <span class="fig-meta" id="out-meta">nothing run yet</span>
+    </div>
+
+    <article class="lb-spread" id="spread-card" hidden aria-label="paired spread summary">
+      <header class="lb-sp-head">
+        <p class="lb-sp-tags" id="sp-tag"></p>
+        <h3 class="lb-sp-title" id="sp-head"></h3>
+        <p class="lb-sp-meta" id="sp-meta"></p>
+      </header>
+      <div class="lb-wr" id="sp-bar" role="img"></div>
+      <div class="lb-sp-grid">
+        <dl class="lb-stats" id="sp-stats"></dl>
+        <div class="lb-seats" id="sp-seats"></div>
+      </div>
+      <details class="tview lb-games" open>
+        <summary>games</summary>
+        <div class="tscroll">
+          <table class="tbl lb-gtbl">
+            <thead><tr><th class="r">#</th><th class="r">pair</th><th>P0 seat</th><th>winner</th><th class="r">turns</th><th class="r">decisions</th><th>flags</th><th class="r">replay</th></tr></thead>
+            <tbody id="sp-games"></tbody>
+          </table>
+        </div>
+      </details>
+    </article>
+
+    <article class="lb-stage" id="stage" aria-label="replay">
+      <div class="lb-stage-head">
+        <div class="lb-stage-sum" id="stage-sum" aria-live="polite"></div>
+        <div class="rp-toggles lb-stage-tg" role="group" aria-label="replay view options">
+          <button type="button" class="tg" id="tg-skip" aria-pressed="true" title="skip steps with only one legal action">skip forced</button>
+          <button type="button" class="tg" id="tg-hands" aria-pressed="true" title="show both hands">open hands</button>
+          <button type="button" class="tg" id="tg-drawer" aria-pressed="true" title="policy and value drawer (d)">rl drawer</button>
+          <button type="button" class="lb-btn" id="stage-dl" disabled>download replay json</button>
+        </div>
+      </div>
+
+      <p class="lb-empty" id="stage-empty">run a matchup, or load a demo replay, to watch it here.</p>
+
+      <div class="rp-main lb-rp" id="main" hidden>
+        <section class="rp-stage" aria-label="board">
+          <div class="table" id="table">
+            <div class="side side-p1" id="side-1"></div>
+            <div class="mid" id="mid" aria-live="polite"></div>
+            <div class="side side-p0" id="side-0"></div>
+          </div>
+          <div class="ctl" role="toolbar" aria-label="playback">
+            <div class="ctl-btns">
+              <button type="button" id="b-first" title="first decision" aria-label="first decision">⏮</button>
+              <button type="button" id="b-prev" title="previous (←)" aria-label="previous decision">◀</button>
+              <button type="button" id="b-play" class="play" title="play / pause (space)" aria-label="play">▶ play</button>
+              <button type="button" id="b-next" title="next (→)" aria-label="next decision">▶</button>
+              <button type="button" id="b-turn" title="next turn (t)" aria-label="jump to next turn">⏭ turn</button>
+              <button type="button" id="b-end" title="last decision" aria-label="last decision">⏭ end</button>
+              <label class="spd"><span class="sr">speed</span>
+                <select id="speed" aria-label="seconds per step">
+                  <option value="400">0.4s</option>
+                  <option value="800" selected>0.8s</option>
+                  <option value="1400">1.4s</option>
+                </select>
+              </label>
+            </div>
+            <div class="ctl-scrub">
+              <input type="range" id="scrub" min="0" max="0" value="0" aria-label="scrub decisions">
+              <span class="pos num" id="pos">— / —</span>
+            </div>
+            <p class="keys">space play · ← → step · t next turn · d drawer · shortcuts pause while you type</p>
+          </div>
+        </section>
+
+        <aside class="drawer" id="drawer" aria-label="policy and value">
+          <div class="dr-sec">
+            <div class="dr-head"><h2>P0 win probability</h2><span class="dr-meta" id="v-read"></span></div>
+            <div class="wp" id="wp" role="img" aria-label="value estimate of P0 win probability across every decision; click to jump"></div>
+            <div class="wp-key"><span><i class="k-line"></i>value head, P0 view</span><span><i class="k-par"></i>50%</span><span><i class="k-cur"></i>now</span></div>
+          </div>
+          <div class="dr-sec">
+            <div class="dr-head"><h2>policy · top legal actions</h2><span class="dr-meta" id="pol-meta"></span></div>
+            <ol class="pol" id="pol"></ol>
+          </div>
+          <div class="dr-sec dr-log">
+            <div class="dr-head"><h2>move log</h2><span class="dr-meta" id="log-meta"></span></div>
+            <ol class="log" id="log"></ol>
+          </div>
+        </aside>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="rp-foot">
+  <p>both seats are the same Ditto 6 checkpoint playing itself; the deck is the only thing that differs. a spread of 8 games is a smoke test, not a verdict: read the 95% ci before the win rate. win rate counts decided games only; censored and aborted games are listed, not dropped. value = the model's own win estimate, not ground truth. card images via Limitless TCG CDN.</p>
+  <p><a href="/">ditto.zarnab.dev</a> · <a href="/replays">replays</a> · <a href="/spread">matchup spread</a></p>
+</footer>
+
+<div class="zoom" id="zoom" hidden aria-hidden="true"></div>
+<script src="/assets/lab.js?v=2"></script>
+</body>
+</html>
