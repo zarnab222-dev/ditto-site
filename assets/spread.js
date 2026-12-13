@@ -45,16 +45,25 @@
   var ctx = canvas.getContext("2d");
   var $ = function (id) { return document.getElementById(id); };
 
+  function isDitto6(label, sha) {
+    var s = String(label || "");
+    var h = String(sha || "").toLowerCase();
+    return /ditto\s*6/i.test(s) || /spec-[a-z]/i.test(s) ||
+      h.indexOf("42f545cc") === 0 || h.indexOf("1463a870") === 0 ||
+      h.indexOf("6c185879") === 0 || h.indexOf("9d5ab9cb") === 0;
+  }
+
   // ---------- data ----------
   function normalize(raw, src) {
     raw = raw || {};
     var et = raw.elo_tracker, e = raw.elo;
-    var elo = et ? { current: et.current_elo, peak: et.peak_elo, byModel: et.by_model || [] }
-      : e ? { current: e.current, peak: e.peak, byModel: e.by_model || [] }
+    var elo = et ? { current: et.current_elo, peak: et.peak_elo, byModel: (et.by_model || []).filter(function (b) { return isDitto6(b.model_label || b.model, b.checkpoint_sha256); }) }
+      : e ? { current: e.current, peak: e.peak, byModel: (e.by_model || []).filter(function (b) { return isDitto6(b.model_label || b.model, b.checkpoint_sha256); }) }
       : { current: null, peak: null, byModel: [] };
     var games = (raw.games || []).filter(function (g) {
       return g && g.mode === "ranked" && (g.bridge_quality || {}).status === "clean" &&
-        (g.winner === "you" || g.winner === "opponent") && g.elo != null;
+        (g.winner === "you" || g.winner === "opponent") && g.elo != null &&
+        isDitto6(g.model_label || g.model, g.checkpoint_sha256);
     });
     return {
       src: src, updated: raw.updated_utc || null, deck: raw.deck || null,
